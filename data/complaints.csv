@@ -1,0 +1,1001 @@
+complaint_id,customer_id,date,product,channel,complaint_text,category,sentiment,priority,repeat_customer,satisfaction_score,resolution_days,status
+CMP0001,CUST0217,2025-02-02,Electronics,Email,I cannot update my account details. The support team was resolved.,Account,Positive,Medium,0,4,4,Open
+CMP0002,CUST0143,2025-01-07,Clothing,Social Media,My refund request is still pending. The support team was helpful.,Refund,Positive,High,1,5,6,In Progress
+CMP0003,CUST0177,2025-09-28,Electronics,Social Media,My order has not arrived yet. I am very disappointed.,Delivery,Negative,Low,1,2,9,Open
+CMP0004,CUST0036,2025-02-16,Clothing,Phone,The application keeps crashing. I am very frustrated.,Technical,Negative,Critical,1,1,2,Open
+CMP0005,CUST0182,2025-08-03,Home,Email,Nobody is responding to my support request. I am very unacceptable.,Customer Service,Negative,High,1,2,10,Resolved
+CMP0006,CUST0167,2025-02-27,Clothing,Email,My delivery is delayed and there is no update. I am very terrible.,Delivery,Negative,Medium,1,1,13,In Progress
+CMP0007,CUST0203,2026-04-15,Clothing,Phone,I cannot log in to my account. The support team was excellent.,Technical,Positive,Critical,1,5,3,Open
+CMP0008,CUST0071,2026-06-06,Beauty,Email,I am unable to reset my password. I am very frustrated.,Account,Negative,Medium,1,1,13,Open
+CMP0009,CUST0033,2026-01-30,Beauty,Chat,Nobody is responding to my support request.,Customer Service,Neutral,Medium,1,5,8,Resolved
+CMP0010,CUST0175,2025-04-25,Home,Social Media,The product stopped working after two days. I am very angry.,Product Quality,Negative,High,0,2,3,In Progress
+CMP0011,CUST0153,2026-06-04,Accessories,Website,My payment was deducted but the order failed. I am very disappointed.,Billing,Negative,Critical,0,1,3,In Progress
+CMP0012,CUST0058,2026-01-07,Home,Website,Nobody is responding to my support request. I am very frustrated.,Customer Service,Negative,Critical,1,1,1,Open
+CMP0013,CUST0282,2025-06-19,Home,Chat,I have not received my refund. The support team was satisfied.,Refund,Positive,High,0,5,14,Resolved
+CMP0014,CUST0265,2026-04-08,Electronics,Website,The application keeps crashing. I am very terrible.,Technical,Negative,High,1,2,4,Open
+CMP0015,CUST0118,2025-03-11,Electronics,Phone,The product arrived damaged. I am very terrible.,Product Quality,Negative,High,0,1,2,Resolved
+CMP0016,CUST0209,2025-07-14,Electronics,Email,The package was delivered to the wrong address. I am very terrible.,Delivery,Negative,High,1,2,11,In Progress
+CMP0017,CUST0174,2025-04-22,Clothing,Website,The item quality is very poor. I am very angry.,Product Quality,Negative,High,0,2,4,Resolved
+CMP0018,CUST0026,2026-07-08,Electronics,Email,The application keeps crashing. I am very disappointed.,Technical,Negative,Medium,0,1,15,Open
+CMP0019,CUST0002,2026-02-04,Home,Social Media,The package was delivered to the wrong address. I am very terrible.,Delivery,Negative,Critical,0,2,5,In Progress
+CMP0020,CUST0152,2025-08-11,Electronics,Chat,I am unable to reset my password. I am very frustrated.,Account,Negative,High,1,1,12,Resolved
+CMP0021,CUST0096,2025-03-12,Accessories,Email,My payment was deducted but the order failed. I am very angry.,Billing,Negative,High,0,1,11,Open
+CMP0022,CUST0215,2026-08-21,Accessories,Chat,The application keeps crashing. I am very frustrated.,Technical,Negative,Medium,0,1,6,In Progress
+CMP0023,CUST0162,2025-03-16,Electronics,Social Media,My delivery is delayed and there is no update. I am very terrible.,Delivery,Negative,Medium,0,2,10,Resolved
+CMP0024,CUST0190,2025-10-19,Clothing,Social Media,I was charged twice for my recent order. I am very frustrated.,Billing,Negative,Medium,1,1,14,Resolved
+CMP0025,CUST0136,2025-04-29,Electronics,Chat,My account was blocked unexpectedly. I am very frustrated.,Account,Negative,Low,1,1,3,In Progress
+CMP0026,CUST0251,2025-09-15,Electronics,Email,The product stopped working after two days.,Product Quality,Neutral,Medium,1,5,11,In Progress
+CMP0027,CUST0283,2026-03-14,Accessories,Email,The customer service team was unhelpful. The support team was resolved.,Customer Service,Positive,High,1,5,2,Open
+CMP0028,CUST0022,2025-11-12,Home,Email,I cannot update my account details. I am very disappointed.,Account,Negative,High,0,1,15,In Progress
+CMP0029,CUST0080,2025-08-31,Clothing,Website,My delivery is delayed and there is no update.,Delivery,Neutral,Low,1,5,15,In Progress
+CMP0030,CUST0082,2025-04-21,Beauty,Email,I was charged twice for my recent order. I am very disappointed.,Billing,Negative,High,1,2,14,In Progress
+CMP0031,CUST0099,2026-02-13,Home,Phone,My order has not arrived yet. I am very unacceptable.,Delivery,Negative,Medium,0,1,14,Open
+CMP0032,CUST0134,2025-07-02,Accessories,Phone,The customer service team was unhelpful. I am very frustrated.,Customer Service,Negative,Medium,1,1,1,Open
+CMP0033,CUST0131,2025-02-15,Beauty,Email,Please process my refund immediately. I am very disappointed.,Refund,Negative,Medium,0,1,9,Resolved
+CMP0034,CUST0064,2025-11-04,Accessories,Phone,I am unable to reset my password. I am very terrible.,Account,Negative,Medium,0,2,11,In Progress
+CMP0035,CUST0292,2025-11-05,Beauty,Chat,The item quality is very poor. I am very frustrated.,Product Quality,Negative,Low,1,1,14,Open
+CMP0036,CUST0227,2026-03-29,Clothing,Chat,The item quality is very poor.,Product Quality,Neutral,High,1,4,8,Resolved
+CMP0037,CUST0159,2025-08-19,Clothing,Website,My delivery is delayed and there is no update. The support team was excellent.,Delivery,Positive,High,1,4,1,Open
+CMP0038,CUST0205,2025-09-07,Clothing,Email,The package was delivered to the wrong address. I am very angry.,Delivery,Negative,Medium,0,2,15,Open
+CMP0039,CUST0286,2025-09-13,Electronics,Social Media,The customer service team was unhelpful.,Customer Service,Neutral,High,1,1,3,In Progress
+CMP0040,CUST0281,2026-04-02,Clothing,Social Media,I am unable to reset my password. I am very frustrated.,Account,Negative,Medium,1,2,8,In Progress
+CMP0041,CUST0226,2025-03-21,Home,Website,Nobody is responding to my support request. I am very disappointed.,Customer Service,Negative,High,1,2,5,In Progress
+CMP0042,CUST0213,2026-02-22,Home,Chat,The product stopped working after two days. The support team was helpful.,Product Quality,Positive,Medium,0,4,8,In Progress
+CMP0043,CUST0245,2025-01-07,Home,Phone,I was charged twice for my recent order. I am very unacceptable.,Billing,Negative,Critical,0,2,13,In Progress
+CMP0044,CUST0140,2026-03-23,Beauty,Email,The customer service team was unhelpful. I am very frustrated.,Customer Service,Negative,High,0,1,7,In Progress
+CMP0045,CUST0202,2026-08-01,Electronics,Email,I am unable to reset my password. I am very terrible.,Account,Negative,High,0,1,11,In Progress
+CMP0046,CUST0233,2025-12-01,Home,Social Media,The package was delivered to the wrong address.,Delivery,Neutral,Medium,1,2,5,In Progress
+CMP0047,CUST0021,2025-02-01,Clothing,Website,The product arrived damaged. I am very frustrated.,Product Quality,Negative,Low,1,1,14,Open
+CMP0048,CUST0112,2026-04-22,Home,Phone,I have not received my refund.,Refund,Neutral,Medium,0,5,3,Resolved
+CMP0049,CUST0160,2026-08-13,Beauty,Social Media,My refund request is still pending. I am very terrible.,Refund,Negative,Critical,0,1,12,Open
+CMP0050,CUST0290,2025-02-12,Home,Chat,My payment was deducted but the order failed. I am very terrible.,Billing,Negative,Low,1,1,7,Resolved
+CMP0051,CUST0222,2026-01-06,Beauty,Website,The product arrived damaged. I am very disappointed.,Product Quality,Negative,Low,1,1,7,Open
+CMP0052,CUST0138,2025-11-27,Clothing,Email,I am unable to reset my password. I am very disappointed.,Account,Negative,High,1,2,5,In Progress
+CMP0053,CUST0250,2025-08-06,Home,Phone,The package was delivered to the wrong address. I am very unacceptable.,Delivery,Negative,Medium,1,1,6,In Progress
+CMP0054,CUST0209,2026-05-16,Accessories,Website,My refund request is still pending. I am very frustrated.,Refund,Negative,Low,0,1,12,In Progress
+CMP0055,CUST0157,2026-08-19,Home,Social Media,I am unable to reset my password. I am very angry.,Account,Negative,Low,0,1,9,Resolved
+CMP0056,CUST0129,2025-08-25,Electronics,Website,The item quality is very poor. I am very frustrated.,Product Quality,Negative,Medium,1,2,6,Open
+CMP0057,CUST0052,2025-07-18,Home,Website,I am unable to reset my password. I am very terrible.,Account,Negative,Medium,1,2,6,Open
+CMP0058,CUST0065,2026-05-18,Electronics,Email,The product arrived damaged. I am very terrible.,Product Quality,Negative,Medium,0,2,10,In Progress
+CMP0059,CUST0034,2026-02-15,Beauty,Email,I cannot log in to my account. I am very terrible.,Technical,Negative,Critical,1,1,10,Resolved
+CMP0060,CUST0128,2025-05-02,Accessories,Social Media,I cannot update my account details.,Account,Neutral,High,1,1,10,Resolved
+CMP0061,CUST0153,2026-03-16,Home,Chat,I have contacted support several times without a solution.,Customer Service,Neutral,High,1,4,10,Open
+CMP0062,CUST0123,2025-06-27,Accessories,Email,My refund request is still pending. The support team was helpful.,Refund,Positive,High,1,4,3,Open
+CMP0063,CUST0233,2025-03-14,Clothing,Phone,I cannot log in to my account. I am very unacceptable.,Technical,Negative,Medium,0,2,13,Resolved
+CMP0064,CUST0073,2025-03-15,Electronics,Website,My refund request is still pending. I am very terrible.,Refund,Negative,Medium,0,2,13,In Progress
+CMP0065,CUST0140,2026-05-28,Accessories,Social Media,My refund request is still pending. I am very disappointed.,Refund,Negative,Medium,1,2,8,Open
+CMP0066,CUST0295,2025-01-22,Home,Chat,I have not received my refund. I am very disappointed.,Refund,Negative,High,0,1,1,Open
+CMP0067,CUST0241,2025-12-23,Beauty,Phone,The website is not loading properly. I am very disappointed.,Technical,Negative,Medium,1,1,6,Resolved
+CMP0068,CUST0233,2025-04-01,Home,Phone,I was charged twice for my recent order. I am very unacceptable.,Billing,Negative,Medium,1,1,6,Open
+CMP0069,CUST0097,2026-06-15,Home,Chat,The customer service team was unhelpful. I am very angry.,Customer Service,Negative,High,1,1,13,In Progress
+CMP0070,CUST0249,2025-05-05,Electronics,Chat,My account was blocked unexpectedly. I am very terrible.,Account,Negative,Medium,0,2,13,Open
+CMP0071,CUST0237,2025-05-01,Clothing,Social Media,I cannot update my account details. I am very angry.,Account,Negative,High,0,1,15,Resolved
+CMP0072,CUST0283,2025-05-29,Beauty,Website,The product stopped working after two days. I am very unacceptable.,Product Quality,Negative,High,1,2,15,Resolved
+CMP0073,CUST0002,2025-10-17,Home,Chat,My refund request is still pending. I am very angry.,Refund,Negative,Medium,1,2,10,Resolved
+CMP0074,CUST0097,2025-09-02,Accessories,Social Media,The application keeps crashing. I am very unacceptable.,Technical,Negative,Medium,1,2,4,In Progress
+CMP0075,CUST0065,2026-05-30,Accessories,Phone,There is an incorrect amount on my invoice. I am very unacceptable.,Billing,Negative,Medium,0,1,14,Open
+CMP0076,CUST0039,2026-04-26,Home,Phone,The customer service team was unhelpful. The support team was satisfied.,Customer Service,Positive,Low,0,4,10,Resolved
+CMP0077,CUST0278,2025-02-06,Accessories,Email,The website is not loading properly. The support team was resolved.,Technical,Positive,Critical,1,5,4,Resolved
+CMP0078,CUST0086,2025-11-03,Electronics,Email,My account was blocked unexpectedly. I am very angry.,Account,Negative,Medium,0,2,6,Open
+CMP0079,CUST0088,2025-06-29,Electronics,Chat,The item quality is very poor. I am very terrible.,Product Quality,Negative,Medium,1,1,14,In Progress
+CMP0080,CUST0237,2025-09-18,Beauty,Phone,My refund request is still pending.,Refund,Neutral,Critical,0,2,11,Open
+CMP0081,CUST0218,2025-09-14,Beauty,Phone,The customer service team was unhelpful. I am very frustrated.,Customer Service,Negative,Medium,1,2,4,In Progress
+CMP0082,CUST0152,2025-10-30,Electronics,Social Media,The customer service team was unhelpful.,Customer Service,Neutral,Medium,1,5,5,Open
+CMP0083,CUST0181,2025-08-13,Clothing,Chat,My refund request is still pending. I am very angry.,Refund,Negative,Critical,1,1,5,Resolved
+CMP0084,CUST0018,2026-08-17,Home,Website,I have contacted support several times without a solution. I am very terrible.,Customer Service,Negative,High,0,2,2,In Progress
+CMP0085,CUST0085,2025-09-21,Beauty,Phone,The product stopped working after two days. I am very terrible.,Product Quality,Negative,Low,1,2,12,In Progress
+CMP0086,CUST0047,2026-02-09,Electronics,Phone,Nobody is responding to my support request. I am very angry.,Customer Service,Negative,Low,0,2,9,Open
+CMP0087,CUST0242,2025-01-26,Accessories,Chat,I cannot log in to my account. I am very disappointed.,Technical,Negative,High,1,1,6,Resolved
+CMP0088,CUST0072,2025-02-16,Electronics,Phone,My delivery is delayed and there is no update. The support team was satisfied.,Delivery,Positive,Critical,1,4,8,Open
+CMP0089,CUST0080,2026-03-01,Electronics,Social Media,I was charged twice for my recent order. I am very terrible.,Billing,Negative,Medium,1,2,10,In Progress
+CMP0090,CUST0189,2026-07-12,Home,Email,The product arrived damaged. I am very terrible.,Product Quality,Negative,Medium,0,1,7,In Progress
+CMP0091,CUST0026,2025-12-08,Clothing,Website,My order has not arrived yet. I am very unacceptable.,Delivery,Negative,Low,0,1,13,Resolved
+CMP0092,CUST0076,2025-01-03,Home,Website,My order has not arrived yet. I am very frustrated.,Delivery,Negative,Medium,0,2,3,Resolved
+CMP0093,CUST0184,2025-09-01,Accessories,Phone,The product arrived damaged.,Product Quality,Neutral,Critical,0,1,1,Open
+CMP0094,CUST0244,2026-04-05,Home,Chat,The product arrived damaged.,Product Quality,Neutral,Medium,0,1,10,Open
+CMP0095,CUST0016,2025-03-04,Beauty,Social Media,The website is not loading properly.,Technical,Neutral,High,1,4,7,Resolved
+CMP0096,CUST0034,2025-05-10,Home,Chat,There is an incorrect amount on my invoice. I am very unacceptable.,Billing,Negative,Low,0,1,11,Resolved
+CMP0097,CUST0051,2025-04-28,Accessories,Website,My refund request is still pending. I am very frustrated.,Refund,Negative,High,1,2,7,In Progress
+CMP0098,CUST0161,2025-09-19,Home,Website,The package was delivered to the wrong address. I am very unacceptable.,Delivery,Negative,Medium,0,2,11,In Progress
+CMP0099,CUST0288,2026-07-30,Home,Email,I was charged twice for my recent order. I am very angry.,Billing,Negative,Medium,1,1,7,In Progress
+CMP0100,CUST0181,2025-04-17,Accessories,Chat,I have contacted support several times without a solution. I am very unacceptable.,Customer Service,Negative,Critical,0,2,4,Open
+CMP0101,CUST0143,2026-08-11,Clothing,Social Media,My account was blocked unexpectedly.,Account,Neutral,Low,1,1,14,Resolved
+CMP0102,CUST0140,2025-11-13,Home,Phone,I have contacted support several times without a solution. I am very frustrated.,Customer Service,Negative,Low,1,1,1,Open
+CMP0103,CUST0193,2026-03-06,Beauty,Phone,Nobody is responding to my support request. I am very unacceptable.,Customer Service,Negative,Low,0,1,3,In Progress
+CMP0104,CUST0026,2025-03-25,Home,Social Media,The product stopped working after two days. I am very frustrated.,Product Quality,Negative,High,0,1,11,In Progress
+CMP0105,CUST0057,2025-10-18,Accessories,Social Media,The website is not loading properly. I am very disappointed.,Technical,Negative,Medium,0,2,9,Resolved
+CMP0106,CUST0105,2025-11-05,Clothing,Website,The product arrived damaged.,Product Quality,Neutral,Critical,0,1,13,In Progress
+CMP0107,CUST0067,2026-01-25,Accessories,Website,The item quality is very poor.,Product Quality,Neutral,Medium,1,2,9,Resolved
+CMP0108,CUST0236,2025-03-21,Home,Chat,I have contacted support several times without a solution. I am very angry.,Customer Service,Negative,Medium,0,1,7,Resolved
+CMP0109,CUST0236,2026-01-06,Electronics,Social Media,The website is not loading properly. I am very disappointed.,Technical,Negative,Low,0,1,14,Open
+CMP0110,CUST0171,2025-06-22,Electronics,Chat,The package was delivered to the wrong address. I am very frustrated.,Delivery,Negative,Low,1,1,11,Open
+CMP0111,CUST0121,2025-04-16,Clothing,Phone,My refund request is still pending.,Refund,Neutral,High,1,2,4,Open
+CMP0112,CUST0290,2025-11-27,Home,Website,I have not received my refund. I am very angry.,Refund,Negative,Medium,1,2,8,Open
+CMP0113,CUST0159,2026-04-18,Beauty,Email,I cannot log in to my account. I am very disappointed.,Technical,Negative,High,1,1,1,In Progress
+CMP0114,CUST0231,2026-08-09,Clothing,Phone,The customer service team was unhelpful. The support team was good.,Customer Service,Positive,High,1,4,10,In Progress
+CMP0115,CUST0021,2025-09-11,Beauty,Social Media,I have not received my refund. I am very unacceptable.,Refund,Negative,Low,1,1,9,Resolved
+CMP0116,CUST0172,2025-03-09,Home,Email,I have not received my refund. I am very disappointed.,Refund,Negative,Medium,1,1,9,Resolved
+CMP0117,CUST0042,2026-08-20,Clothing,Phone,I cannot log in to my account.,Technical,Neutral,Critical,0,3,5,Resolved
+CMP0118,CUST0169,2025-05-11,Accessories,Email,I am unable to reset my password. I am very frustrated.,Account,Negative,High,0,2,11,Resolved
+CMP0119,CUST0099,2025-08-20,Clothing,Website,The website is not loading properly. I am very disappointed.,Technical,Negative,Medium,0,2,2,In Progress
+CMP0120,CUST0193,2025-06-07,Clothing,Website,Nobody is responding to my support request. I am very frustrated.,Customer Service,Negative,High,0,1,14,Resolved
+CMP0121,CUST0122,2026-03-31,Accessories,Phone,I have contacted support several times without a solution. I am very terrible.,Customer Service,Negative,High,0,2,13,Resolved
+CMP0122,CUST0189,2026-08-08,Beauty,Social Media,The customer service team was unhelpful.,Customer Service,Neutral,Medium,1,2,13,In Progress
+CMP0123,CUST0129,2025-02-23,Beauty,Phone,The customer service team was unhelpful. I am very unacceptable.,Customer Service,Negative,Critical,0,1,9,Open
+CMP0124,CUST0263,2025-05-31,Beauty,Email,I am unable to reset my password. I am very disappointed.,Account,Negative,Low,0,2,15,Open
+CMP0125,CUST0121,2026-01-31,Electronics,Phone,The customer service team was unhelpful. I am very angry.,Customer Service,Negative,Medium,1,2,4,Open
+CMP0126,CUST0242,2025-05-23,Beauty,Social Media,The product arrived damaged. I am very disappointed.,Product Quality,Negative,High,0,2,10,Open
+CMP0127,CUST0148,2025-09-01,Home,Email,I was charged twice for my recent order.,Billing,Neutral,High,1,1,1,Open
+CMP0128,CUST0264,2026-08-12,Clothing,Website,The website is not loading properly. I am very unacceptable.,Technical,Negative,Low,1,1,5,In Progress
+CMP0129,CUST0035,2026-06-23,Accessories,Chat,My payment was deducted but the order failed. I am very frustrated.,Billing,Negative,Medium,0,2,13,Resolved
+CMP0130,CUST0009,2026-01-01,Electronics,Phone,I have not received my refund. I am very unacceptable.,Refund,Negative,Low,1,2,4,Resolved
+CMP0131,CUST0023,2025-12-27,Accessories,Phone,I am unable to reset my password.,Account,Neutral,High,1,2,14,Resolved
+CMP0132,CUST0019,2025-10-28,Clothing,Email,My delivery is delayed and there is no update. I am very unacceptable.,Delivery,Negative,High,0,2,13,Open
+CMP0133,CUST0098,2025-10-20,Home,Email,There is an incorrect amount on my invoice. I am very frustrated.,Billing,Negative,Medium,1,1,14,Resolved
+CMP0134,CUST0198,2025-12-14,Clothing,Social Media,The item quality is very poor.,Product Quality,Neutral,Medium,1,4,12,In Progress
+CMP0135,CUST0221,2025-07-04,Accessories,Phone,The product stopped working after two days.,Product Quality,Neutral,Low,1,1,6,Open
+CMP0136,CUST0180,2026-04-03,Electronics,Phone,There is an incorrect amount on my invoice. I am very disappointed.,Billing,Negative,Medium,1,2,10,In Progress
+CMP0137,CUST0016,2025-05-27,Accessories,Social Media,The product stopped working after two days. I am very angry.,Product Quality,Negative,Low,1,1,1,Open
+CMP0138,CUST0231,2026-01-15,Home,Social Media,I was charged twice for my recent order. I am very disappointed.,Billing,Negative,Medium,0,1,13,Open
+CMP0139,CUST0014,2025-07-10,Beauty,Chat,I have not received my refund. I am very unacceptable.,Refund,Negative,Medium,1,1,7,Resolved
+CMP0140,CUST0063,2025-05-19,Electronics,Social Media,There is an incorrect amount on my invoice. I am very unacceptable.,Billing,Negative,Medium,1,1,3,Resolved
+CMP0141,CUST0154,2025-06-11,Clothing,Phone,The application keeps crashing. I am very disappointed.,Technical,Negative,High,0,2,9,Open
+CMP0142,CUST0240,2026-07-19,Clothing,Chat,I was charged twice for my recent order. I am very terrible.,Billing,Negative,High,0,2,15,Open
+CMP0143,CUST0065,2025-11-21,Electronics,Social Media,There is an incorrect amount on my invoice. I am very unacceptable.,Billing,Negative,High,1,1,8,Resolved
+CMP0144,CUST0222,2026-05-30,Electronics,Email,Please process my refund immediately.,Refund,Neutral,High,0,2,9,Open
+CMP0145,CUST0266,2025-10-18,Electronics,Phone,The product arrived damaged.,Product Quality,Neutral,Critical,0,3,4,Resolved
+CMP0146,CUST0087,2026-08-18,Clothing,Website,Please process my refund immediately.,Refund,Neutral,Medium,0,5,11,Resolved
+CMP0147,CUST0296,2025-09-29,Clothing,Chat,I am unable to reset my password. I am very frustrated.,Account,Negative,Low,0,1,7,Resolved
+CMP0148,CUST0208,2025-11-01,Beauty,Email,I cannot update my account details. I am very frustrated.,Account,Negative,Medium,1,1,12,Open
+CMP0149,CUST0177,2026-02-13,Clothing,Phone,The package was delivered to the wrong address. I am very unacceptable.,Delivery,Negative,Medium,0,2,9,Resolved
+CMP0150,CUST0073,2025-04-10,Electronics,Phone,There is an incorrect amount on my invoice.,Billing,Neutral,Low,1,2,7,Resolved
+CMP0151,CUST0256,2026-06-12,Beauty,Social Media,The application keeps crashing. I am very terrible.,Technical,Negative,High,1,1,15,In Progress
+CMP0152,CUST0025,2025-02-21,Home,Social Media,The application keeps crashing. The support team was satisfied.,Technical,Positive,High,0,5,10,Resolved
+CMP0153,CUST0069,2025-09-28,Home,Social Media,My account was blocked unexpectedly.,Account,Neutral,Low,0,4,6,Open
+CMP0154,CUST0259,2026-04-07,Accessories,Phone,The application keeps crashing. I am very terrible.,Technical,Negative,Medium,1,2,14,Resolved
+CMP0155,CUST0174,2026-07-26,Home,Website,I am unable to reset my password.,Account,Neutral,Critical,1,3,4,Resolved
+CMP0156,CUST0077,2026-06-12,Clothing,Phone,Please process my refund immediately. I am very angry.,Refund,Negative,Low,1,2,15,Resolved
+CMP0157,CUST0260,2026-06-06,Accessories,Social Media,The product arrived damaged. I am very frustrated.,Product Quality,Negative,High,1,2,12,Resolved
+CMP0158,CUST0014,2026-05-01,Home,Chat,The item quality is very poor. I am very disappointed.,Product Quality,Negative,Medium,0,2,10,Open
+CMP0159,CUST0017,2026-08-10,Electronics,Website,I cannot update my account details. I am very terrible.,Account,Negative,High,1,1,1,In Progress
+CMP0160,CUST0242,2025-03-05,Clothing,Chat,The item quality is very poor.,Product Quality,Neutral,High,1,5,4,Resolved
+CMP0161,CUST0280,2025-12-29,Home,Chat,The product stopped working after two days. I am very unacceptable.,Product Quality,Negative,Medium,0,2,8,Open
+CMP0162,CUST0251,2025-11-21,Beauty,Phone,The package was delivered to the wrong address. I am very terrible.,Delivery,Negative,Critical,1,1,9,Resolved
+CMP0163,CUST0177,2025-05-30,Home,Email,The item quality is very poor.,Product Quality,Neutral,High,1,4,5,Resolved
+CMP0164,CUST0288,2025-10-06,Clothing,Email,There is an incorrect amount on my invoice. I am very disappointed.,Billing,Negative,High,0,2,10,Resolved
+CMP0165,CUST0027,2025-04-13,Beauty,Phone,I have not received my refund.,Refund,Neutral,High,0,2,12,In Progress
+CMP0166,CUST0245,2025-07-24,Home,Phone,My payment was deducted but the order failed. I am very angry.,Billing,Negative,Critical,0,2,5,Resolved
+CMP0167,CUST0091,2025-02-07,Beauty,Social Media,I was charged twice for my recent order. I am very terrible.,Billing,Negative,High,0,2,3,Resolved
+CMP0168,CUST0233,2026-07-11,Accessories,Social Media,The customer service team was unhelpful. I am very angry.,Customer Service,Negative,Medium,0,2,15,Open
+CMP0169,CUST0132,2025-07-10,Electronics,Phone,I have contacted support several times without a solution. I am very terrible.,Customer Service,Negative,High,1,2,13,In Progress
+CMP0170,CUST0045,2026-02-15,Electronics,Website,My refund request is still pending. I am very terrible.,Refund,Negative,High,1,2,3,In Progress
+CMP0171,CUST0299,2026-08-10,Electronics,Phone,The product arrived damaged. The support team was satisfied.,Product Quality,Positive,Medium,1,5,11,In Progress
+CMP0172,CUST0061,2025-10-30,Home,Chat,I cannot update my account details. The support team was good.,Account,Positive,Medium,0,5,4,Open
+CMP0173,CUST0282,2026-04-28,Accessories,Website,The package was delivered to the wrong address.,Delivery,Neutral,High,1,4,13,Open
+CMP0174,CUST0032,2026-07-15,Accessories,Website,I am unable to reset my password. I am very angry.,Account,Negative,High,1,1,10,Resolved
+CMP0175,CUST0047,2026-06-07,Beauty,Email,My order has not arrived yet. I am very frustrated.,Delivery,Negative,Medium,0,2,8,Open
+CMP0176,CUST0131,2025-01-04,Clothing,Chat,Please process my refund immediately. I am very angry.,Refund,Negative,High,1,2,2,Open
+CMP0177,CUST0147,2026-02-23,Clothing,Website,I cannot log in to my account. I am very frustrated.,Technical,Negative,Critical,0,1,13,Resolved
+CMP0178,CUST0193,2025-03-24,Accessories,Website,I am unable to reset my password. I am very disappointed.,Account,Negative,Critical,1,2,11,In Progress
+CMP0179,CUST0153,2026-04-20,Accessories,Social Media,I was charged twice for my recent order. I am very unacceptable.,Billing,Negative,High,0,1,9,In Progress
+CMP0180,CUST0058,2025-02-02,Beauty,Chat,Nobody is responding to my support request.,Customer Service,Neutral,Medium,1,2,13,Open
+CMP0181,CUST0206,2026-03-26,Clothing,Chat,My order has not arrived yet. The support team was excellent.,Delivery,Positive,Low,0,4,4,Open
+CMP0182,CUST0122,2025-11-06,Clothing,Chat,My delivery is delayed and there is no update. I am very terrible.,Delivery,Negative,High,1,2,4,In Progress
+CMP0183,CUST0025,2025-12-19,Beauty,Chat,The item quality is very poor. The support team was excellent.,Product Quality,Positive,Critical,0,5,6,Resolved
+CMP0184,CUST0116,2025-11-04,Clothing,Social Media,I cannot log in to my account.,Technical,Neutral,Medium,1,2,15,Open
+CMP0185,CUST0105,2025-12-05,Electronics,Social Media,Please process my refund immediately. I am very frustrated.,Refund,Negative,High,1,2,14,In Progress
+CMP0186,CUST0038,2025-07-12,Accessories,Chat,My payment was deducted but the order failed. I am very terrible.,Billing,Negative,Low,1,1,4,In Progress
+CMP0187,CUST0125,2025-07-29,Beauty,Website,The package was delivered to the wrong address. I am very angry.,Delivery,Negative,Medium,0,2,9,In Progress
+CMP0188,CUST0263,2026-05-25,Beauty,Email,The customer service team was unhelpful. I am very frustrated.,Customer Service,Negative,High,1,2,13,Resolved
+CMP0189,CUST0075,2025-01-17,Home,Chat,I cannot log in to my account. I am very disappointed.,Technical,Negative,Medium,0,1,15,Resolved
+CMP0190,CUST0256,2026-07-18,Home,Phone,My refund request is still pending. I am very terrible.,Refund,Negative,Medium,0,1,13,In Progress
+CMP0191,CUST0280,2026-05-16,Clothing,Chat,I am unable to reset my password. I am very unacceptable.,Account,Negative,Medium,1,1,11,Open
+CMP0192,CUST0071,2025-08-25,Electronics,Website,I have not received my refund. I am very angry.,Refund,Negative,Critical,0,2,1,Open
+CMP0193,CUST0004,2026-06-29,Accessories,Social Media,Please process my refund immediately. I am very frustrated.,Refund,Negative,High,1,1,1,Open
+CMP0194,CUST0221,2025-07-03,Electronics,Email,My refund request is still pending.,Refund,Neutral,Critical,0,5,9,Open
+CMP0195,CUST0192,2026-02-20,Beauty,Chat,My order has not arrived yet. I am very disappointed.,Delivery,Negative,High,1,1,4,Resolved
+CMP0196,CUST0195,2026-01-22,Accessories,Social Media,The package was delivered to the wrong address. I am very angry.,Delivery,Negative,High,0,2,1,Resolved
+CMP0197,CUST0290,2025-04-08,Accessories,Email,My payment was deducted but the order failed.,Billing,Neutral,Medium,1,3,4,Open
+CMP0198,CUST0092,2025-11-19,Electronics,Website,I have contacted support several times without a solution. I am very unacceptable.,Customer Service,Negative,Medium,0,1,10,Open
+CMP0199,CUST0277,2025-12-06,Beauty,Website,I have contacted support several times without a solution. I am very angry.,Customer Service,Negative,Medium,0,2,13,Resolved
+CMP0200,CUST0175,2026-02-11,Home,Email,I cannot update my account details. I am very disappointed.,Account,Negative,Low,1,1,11,In Progress
+CMP0201,CUST0300,2026-01-25,Electronics,Chat,The customer service team was unhelpful. I am very disappointed.,Customer Service,Negative,High,1,1,5,Open
+CMP0202,CUST0185,2025-04-20,Electronics,Email,I cannot update my account details. The support team was helpful.,Account,Positive,Medium,0,5,5,In Progress
+CMP0203,CUST0286,2026-07-23,Accessories,Social Media,The item quality is very poor.,Product Quality,Neutral,Low,1,4,2,Open
+CMP0204,CUST0150,2026-02-28,Beauty,Email,There is an incorrect amount on my invoice. I am very frustrated.,Billing,Negative,High,1,1,12,Resolved
+CMP0205,CUST0253,2025-05-30,Electronics,Website,My delivery is delayed and there is no update. I am very unacceptable.,Delivery,Negative,Medium,1,2,7,In Progress
+CMP0206,CUST0235,2025-04-20,Clothing,Phone,I cannot log in to my account. I am very angry.,Technical,Negative,Medium,0,1,1,In Progress
+CMP0207,CUST0154,2025-11-25,Accessories,Website,The product stopped working after two days. I am very disappointed.,Product Quality,Negative,Medium,1,1,8,In Progress
+CMP0208,CUST0167,2026-01-21,Home,Social Media,The package was delivered to the wrong address. I am very disappointed.,Delivery,Negative,High,1,1,6,Open
+CMP0209,CUST0225,2025-10-26,Electronics,Social Media,I have not received my refund. I am very frustrated.,Refund,Negative,Medium,0,1,11,In Progress
+CMP0210,CUST0230,2026-05-06,Accessories,Social Media,My delivery is delayed and there is no update. I am very disappointed.,Delivery,Negative,High,1,1,9,Resolved
+CMP0211,CUST0056,2025-09-12,Home,Website,I have contacted support several times without a solution. I am very angry.,Customer Service,Negative,High,1,1,11,Resolved
+CMP0212,CUST0006,2025-04-11,Home,Website,My payment was deducted but the order failed. I am very unacceptable.,Billing,Negative,Critical,1,1,9,Resolved
+CMP0213,CUST0257,2025-06-04,Home,Email,My refund request is still pending. I am very frustrated.,Refund,Negative,Medium,1,2,8,Open
+CMP0214,CUST0176,2026-04-12,Clothing,Chat,The item quality is very poor. I am very angry.,Product Quality,Negative,Low,0,2,8,In Progress
+CMP0215,CUST0012,2025-12-18,Electronics,Website,The application keeps crashing. I am very unacceptable.,Technical,Negative,Medium,1,1,15,Resolved
+CMP0216,CUST0119,2026-02-19,Clothing,Website,My delivery is delayed and there is no update.,Delivery,Neutral,Medium,1,4,11,Resolved
+CMP0217,CUST0200,2025-01-05,Clothing,Website,I cannot log in to my account. The support team was excellent.,Technical,Positive,Critical,1,5,5,Resolved
+CMP0218,CUST0059,2025-09-26,Beauty,Chat,Nobody is responding to my support request. I am very frustrated.,Customer Service,Negative,Medium,1,2,11,In Progress
+CMP0219,CUST0153,2025-03-28,Clothing,Phone,Please process my refund immediately. I am very frustrated.,Refund,Negative,Low,1,1,2,Open
+CMP0220,CUST0071,2026-08-12,Beauty,Social Media,The product arrived damaged.,Product Quality,Neutral,High,1,4,3,In Progress
+CMP0221,CUST0096,2025-11-19,Beauty,Chat,I am unable to reset my password. I am very terrible.,Account,Negative,High,1,1,1,In Progress
+CMP0222,CUST0252,2026-03-02,Beauty,Social Media,There is an incorrect amount on my invoice.,Billing,Neutral,High,1,4,3,Open
+CMP0223,CUST0087,2026-04-14,Accessories,Social Media,I have not received my refund. I am very terrible.,Refund,Negative,Medium,1,2,9,Resolved
+CMP0224,CUST0022,2026-03-28,Accessories,Website,My payment was deducted but the order failed.,Billing,Neutral,High,1,5,7,Open
+CMP0225,CUST0179,2025-03-31,Beauty,Email,I am unable to reset my password. I am very disappointed.,Account,Negative,Critical,0,2,13,Open
+CMP0226,CUST0106,2025-07-31,Electronics,Chat,My delivery is delayed and there is no update. I am very disappointed.,Delivery,Negative,Critical,1,1,6,Resolved
+CMP0227,CUST0264,2025-04-08,Clothing,Social Media,The product stopped working after two days. I am very disappointed.,Product Quality,Negative,Critical,1,2,15,Open
+CMP0228,CUST0165,2025-09-11,Beauty,Social Media,The product stopped working after two days.,Product Quality,Neutral,Critical,0,2,3,Resolved
+CMP0229,CUST0189,2026-04-11,Beauty,Phone,My account was blocked unexpectedly. I am very unacceptable.,Account,Negative,Medium,0,2,10,Open
+CMP0230,CUST0112,2026-03-16,Clothing,Social Media,I have contacted support several times without a solution. The support team was satisfied.,Customer Service,Positive,High,1,5,5,In Progress
+CMP0231,CUST0024,2025-04-12,Beauty,Email,The customer service team was unhelpful. I am very frustrated.,Customer Service,Negative,Low,1,1,2,Open
+CMP0232,CUST0141,2025-04-06,Home,Phone,I cannot log in to my account. The support team was satisfied.,Technical,Positive,Medium,0,4,2,In Progress
+CMP0233,CUST0220,2025-04-04,Electronics,Email,I am unable to reset my password.,Account,Neutral,Medium,1,2,4,In Progress
+CMP0234,CUST0062,2026-03-09,Clothing,Social Media,I was charged twice for my recent order. I am very frustrated.,Billing,Negative,High,0,2,2,Open
+CMP0235,CUST0196,2025-05-17,Clothing,Email,The application keeps crashing. I am very angry.,Technical,Negative,Low,1,1,9,Resolved
+CMP0236,CUST0227,2025-08-11,Electronics,Email,My payment was deducted but the order failed. I am very unacceptable.,Billing,Negative,Medium,0,2,3,Open
+CMP0237,CUST0044,2025-09-12,Accessories,Chat,My refund request is still pending. I am very unacceptable.,Refund,Negative,Medium,0,2,10,Resolved
+CMP0238,CUST0201,2025-10-30,Electronics,Website,Please process my refund immediately. I am very angry.,Refund,Negative,High,1,1,8,In Progress
+CMP0239,CUST0068,2026-02-01,Accessories,Social Media,I was charged twice for my recent order. I am very frustrated.,Billing,Negative,Low,0,2,6,Resolved
+CMP0240,CUST0111,2025-02-10,Electronics,Social Media,I cannot update my account details. I am very angry.,Account,Negative,Low,0,2,9,In Progress
+CMP0241,CUST0143,2025-03-27,Home,Email,I am unable to reset my password. I am very unacceptable.,Account,Negative,Medium,1,1,9,Open
+CMP0242,CUST0123,2025-03-01,Clothing,Email,Nobody is responding to my support request. I am very unacceptable.,Customer Service,Negative,High,0,2,15,In Progress
+CMP0243,CUST0071,2025-01-12,Clothing,Social Media,There is an incorrect amount on my invoice. I am very angry.,Billing,Negative,Medium,0,1,6,Resolved
+CMP0244,CUST0016,2025-12-10,Beauty,Phone,My refund request is still pending.,Refund,Neutral,Medium,1,1,9,Open
+CMP0245,CUST0291,2025-06-20,Home,Website,The product stopped working after two days. I am very angry.,Product Quality,Negative,Medium,1,2,5,Open
+CMP0246,CUST0126,2025-02-17,Beauty,Phone,My refund request is still pending. I am very terrible.,Refund,Negative,High,0,1,7,Open
+CMP0247,CUST0139,2025-03-21,Accessories,Phone,My order has not arrived yet. I am very unacceptable.,Delivery,Negative,Medium,0,2,2,Resolved
+CMP0248,CUST0036,2026-04-22,Home,Phone,I cannot update my account details.,Account,Neutral,High,0,4,6,Open
+CMP0249,CUST0238,2026-01-13,Accessories,Social Media,Please process my refund immediately. The support team was helpful.,Refund,Positive,Medium,1,4,13,Open
+CMP0250,CUST0278,2025-12-21,Electronics,Phone,I am unable to reset my password. I am very terrible.,Account,Negative,Medium,1,1,1,Resolved
+CMP0251,CUST0031,2025-05-26,Home,Email,The website is not loading properly. I am very angry.,Technical,Negative,Medium,0,2,1,Open
+CMP0252,CUST0259,2025-05-17,Beauty,Email,I have contacted support several times without a solution. I am very disappointed.,Customer Service,Negative,Medium,0,1,10,Resolved
+CMP0253,CUST0168,2025-11-22,Beauty,Phone,There is an incorrect amount on my invoice. I am very terrible.,Billing,Negative,Medium,1,2,4,Open
+CMP0254,CUST0239,2025-11-18,Beauty,Email,My order has not arrived yet. I am very frustrated.,Delivery,Negative,Low,0,2,9,In Progress
+CMP0255,CUST0156,2025-02-11,Clothing,Phone,Nobody is responding to my support request. I am very unacceptable.,Customer Service,Negative,Medium,0,1,3,Open
+CMP0256,CUST0016,2026-02-19,Beauty,Chat,I cannot update my account details. I am very unacceptable.,Account,Negative,High,1,1,12,Resolved
+CMP0257,CUST0102,2026-02-15,Home,Email,My order has not arrived yet. I am very terrible.,Delivery,Negative,Low,0,1,10,Resolved
+CMP0258,CUST0170,2025-05-06,Electronics,Social Media,The product arrived damaged. The support team was good.,Product Quality,Positive,Medium,1,4,1,Open
+CMP0259,CUST0182,2025-08-08,Clothing,Phone,Please process my refund immediately. I am very unacceptable.,Refund,Negative,Medium,1,1,5,In Progress
+CMP0260,CUST0282,2026-05-06,Electronics,Email,My order has not arrived yet. I am very frustrated.,Delivery,Negative,Medium,1,2,5,In Progress
+CMP0261,CUST0010,2026-01-27,Home,Social Media,The package was delivered to the wrong address.,Delivery,Neutral,Critical,0,5,9,In Progress
+CMP0262,CUST0016,2025-10-15,Electronics,Social Media,The product stopped working after two days. I am very unacceptable.,Product Quality,Negative,Medium,0,1,9,In Progress
+CMP0263,CUST0113,2026-08-13,Beauty,Phone,I have contacted support several times without a solution. I am very terrible.,Customer Service,Negative,Low,0,1,15,Open
+CMP0264,CUST0289,2025-07-12,Beauty,Chat,My order has not arrived yet. I am very disappointed.,Delivery,Negative,Critical,0,1,5,Open
+CMP0265,CUST0001,2025-12-06,Accessories,Website,The application keeps crashing. The support team was helpful.,Technical,Positive,High,0,5,13,Open
+CMP0266,CUST0012,2025-06-01,Accessories,Website,The product stopped working after two days.,Product Quality,Neutral,High,1,1,13,Open
+CMP0267,CUST0173,2025-11-06,Home,Website,I have contacted support several times without a solution. I am very angry.,Customer Service,Negative,Medium,1,1,3,Resolved
+CMP0268,CUST0194,2025-11-11,Home,Website,The website is not loading properly. I am very disappointed.,Technical,Negative,Medium,1,1,3,Resolved
+CMP0269,CUST0114,2026-08-03,Electronics,Social Media,My payment was deducted but the order failed. I am very unacceptable.,Billing,Negative,Critical,0,2,3,In Progress
+CMP0270,CUST0172,2026-04-03,Electronics,Phone,I cannot update my account details.,Account,Neutral,Critical,0,1,4,Open
+CMP0271,CUST0215,2025-06-20,Beauty,Social Media,I cannot update my account details. I am very angry.,Account,Negative,High,0,2,15,In Progress
+CMP0272,CUST0038,2025-02-04,Home,Email,The product stopped working after two days. I am very unacceptable.,Product Quality,Negative,High,0,2,6,In Progress
+CMP0273,CUST0174,2026-05-10,Electronics,Social Media,I was charged twice for my recent order. I am very unacceptable.,Billing,Negative,Medium,0,1,11,Open
+CMP0274,CUST0210,2026-07-22,Accessories,Phone,Please process my refund immediately.,Refund,Neutral,Low,0,2,11,In Progress
+CMP0275,CUST0185,2025-01-04,Beauty,Email,The product arrived damaged. The support team was satisfied.,Product Quality,Positive,High,1,4,5,Resolved
+CMP0276,CUST0243,2025-04-29,Home,Social Media,I am unable to reset my password. I am very angry.,Account,Negative,Low,0,1,8,In Progress
+CMP0277,CUST0096,2026-04-02,Electronics,Phone,My account was blocked unexpectedly. The support team was excellent.,Account,Positive,Medium,1,5,8,In Progress
+CMP0278,CUST0278,2026-02-28,Accessories,Website,The product arrived damaged. I am very frustrated.,Product Quality,Negative,Low,0,2,9,Open
+CMP0279,CUST0244,2025-11-03,Electronics,Social Media,The customer service team was unhelpful. I am very unacceptable.,Customer Service,Negative,Critical,1,1,15,Resolved
+CMP0280,CUST0089,2025-06-21,Clothing,Website,My payment was deducted but the order failed. I am very frustrated.,Billing,Negative,High,0,2,3,Open
+CMP0281,CUST0164,2025-03-10,Electronics,Social Media,The application keeps crashing. I am very unacceptable.,Technical,Negative,Medium,0,2,9,In Progress
+CMP0282,CUST0058,2026-03-01,Clothing,Website,Please process my refund immediately. I am very frustrated.,Refund,Negative,Medium,0,2,10,Resolved
+CMP0283,CUST0211,2025-09-28,Beauty,Social Media,I have not received my refund. I am very frustrated.,Refund,Negative,High,1,2,10,Resolved
+CMP0284,CUST0203,2025-12-06,Clothing,Email,The application keeps crashing.,Technical,Neutral,Medium,1,1,12,In Progress
+CMP0285,CUST0069,2025-11-04,Beauty,Phone,The item quality is very poor. The support team was resolved.,Product Quality,Positive,Medium,1,4,5,Resolved
+CMP0286,CUST0029,2026-06-12,Clothing,Email,The website is not loading properly. I am very terrible.,Technical,Negative,Medium,1,2,5,Resolved
+CMP0287,CUST0099,2025-07-25,Electronics,Website,Please process my refund immediately.,Refund,Neutral,Critical,0,2,1,In Progress
+CMP0288,CUST0064,2025-02-01,Clothing,Phone,There is an incorrect amount on my invoice. I am very disappointed.,Billing,Negative,Medium,1,2,8,Resolved
+CMP0289,CUST0133,2025-04-03,Home,Email,The application keeps crashing. I am very unacceptable.,Technical,Negative,High,1,1,7,Open
+CMP0290,CUST0210,2026-06-10,Electronics,Email,My delivery is delayed and there is no update. I am very terrible.,Delivery,Negative,Critical,0,2,8,Open
+CMP0291,CUST0193,2025-12-24,Beauty,Phone,I cannot update my account details. I am very angry.,Account,Negative,Medium,1,2,4,In Progress
+CMP0292,CUST0288,2025-10-17,Home,Email,The product stopped working after two days. I am very frustrated.,Product Quality,Negative,Medium,0,2,8,Open
+CMP0293,CUST0265,2025-09-04,Electronics,Chat,The item quality is very poor. I am very disappointed.,Product Quality,Negative,Medium,1,1,7,Resolved
+CMP0294,CUST0133,2026-03-05,Beauty,Social Media,The product stopped working after two days.,Product Quality,Neutral,Low,1,3,12,Open
+CMP0295,CUST0184,2026-06-04,Home,Website,My refund request is still pending. I am very terrible.,Refund,Negative,Medium,0,2,14,Resolved
+CMP0296,CUST0094,2025-12-10,Electronics,Website,I have not received my refund.,Refund,Neutral,Medium,1,5,6,Open
+CMP0297,CUST0241,2025-02-24,Accessories,Chat,My account was blocked unexpectedly. I am very disappointed.,Account,Negative,Medium,1,1,10,Open
+CMP0298,CUST0071,2025-07-25,Home,Social Media,The application keeps crashing. I am very unacceptable.,Technical,Negative,High,1,1,10,In Progress
+CMP0299,CUST0161,2025-03-01,Electronics,Social Media,The package was delivered to the wrong address. I am very terrible.,Delivery,Negative,High,1,1,5,Open
+CMP0300,CUST0220,2026-02-18,Beauty,Social Media,Nobody is responding to my support request. I am very terrible.,Customer Service,Negative,Medium,0,2,7,Open
+CMP0301,CUST0272,2025-07-15,Electronics,Email,My payment was deducted but the order failed.,Billing,Neutral,Medium,0,3,11,Resolved
+CMP0302,CUST0086,2025-03-08,Electronics,Phone,My order has not arrived yet. I am very disappointed.,Delivery,Negative,Medium,0,2,5,In Progress
+CMP0303,CUST0184,2025-07-12,Clothing,Social Media,I am unable to reset my password. I am very disappointed.,Account,Negative,Medium,0,2,1,Open
+CMP0304,CUST0020,2026-01-20,Home,Chat,My delivery is delayed and there is no update. I am very terrible.,Delivery,Negative,High,0,2,10,Open
+CMP0305,CUST0195,2025-05-07,Accessories,Phone,I have not received my refund. I am very angry.,Refund,Negative,Low,0,2,8,Resolved
+CMP0306,CUST0071,2026-03-05,Electronics,Chat,My order has not arrived yet. I am very angry.,Delivery,Negative,Medium,0,2,12,Resolved
+CMP0307,CUST0103,2025-09-27,Accessories,Website,There is an incorrect amount on my invoice.,Billing,Neutral,Low,0,5,6,Resolved
+CMP0308,CUST0170,2025-08-29,Electronics,Email,I cannot log in to my account.,Technical,Neutral,High,0,4,11,Open
+CMP0309,CUST0119,2026-04-13,Home,Phone,My payment was deducted but the order failed. I am very terrible.,Billing,Negative,Critical,0,2,8,Open
+CMP0310,CUST0049,2025-02-16,Electronics,Website,I was charged twice for my recent order. I am very disappointed.,Billing,Negative,Medium,1,1,11,Resolved
+CMP0311,CUST0176,2025-07-07,Electronics,Social Media,The package was delivered to the wrong address. I am very unacceptable.,Delivery,Negative,Critical,1,2,7,In Progress
+CMP0312,CUST0031,2025-06-13,Electronics,Social Media,The item quality is very poor. I am very unacceptable.,Product Quality,Negative,High,0,1,15,Resolved
+CMP0313,CUST0067,2026-05-10,Beauty,Email,The website is not loading properly. I am very terrible.,Technical,Negative,High,1,1,15,In Progress
+CMP0314,CUST0222,2025-09-12,Beauty,Phone,The application keeps crashing. The support team was resolved.,Technical,Positive,Low,0,4,11,Resolved
+CMP0315,CUST0081,2026-06-02,Beauty,Social Media,My account was blocked unexpectedly.,Account,Neutral,High,0,1,14,Open
+CMP0316,CUST0282,2026-01-23,Beauty,Website,There is an incorrect amount on my invoice. I am very disappointed.,Billing,Negative,Critical,0,1,2,In Progress
+CMP0317,CUST0053,2026-02-18,Beauty,Email,The website is not loading properly. I am very unacceptable.,Technical,Negative,Medium,0,1,9,Resolved
+CMP0318,CUST0187,2025-02-25,Clothing,Social Media,I was charged twice for my recent order. I am very frustrated.,Billing,Negative,High,0,2,6,Resolved
+CMP0319,CUST0002,2025-12-16,Home,Phone,I have contacted support several times without a solution. I am very disappointed.,Customer Service,Negative,High,0,1,9,Resolved
+CMP0320,CUST0210,2025-04-20,Home,Chat,The product stopped working after two days.,Product Quality,Neutral,Critical,1,2,4,Open
+CMP0321,CUST0056,2026-03-01,Electronics,Chat,There is an incorrect amount on my invoice.,Billing,Neutral,High,0,3,2,In Progress
+CMP0322,CUST0284,2026-03-20,Accessories,Social Media,The website is not loading properly. I am very frustrated.,Technical,Negative,Low,1,1,15,Resolved
+CMP0323,CUST0165,2026-06-01,Beauty,Social Media,Nobody is responding to my support request. I am very terrible.,Customer Service,Negative,High,0,2,10,Resolved
+CMP0324,CUST0069,2025-05-22,Beauty,Chat,Nobody is responding to my support request.,Customer Service,Neutral,Critical,1,4,12,Resolved
+CMP0325,CUST0149,2025-12-20,Clothing,Website,Please process my refund immediately. I am very frustrated.,Refund,Negative,Critical,0,1,9,Resolved
+CMP0326,CUST0274,2025-10-20,Beauty,Email,I am unable to reset my password. I am very angry.,Account,Negative,High,1,2,9,Open
+CMP0327,CUST0083,2025-10-21,Home,Website,There is an incorrect amount on my invoice.,Billing,Neutral,High,0,3,14,Open
+CMP0328,CUST0053,2026-07-30,Clothing,Chat,My account was blocked unexpectedly.,Account,Neutral,High,1,4,7,Open
+CMP0329,CUST0214,2025-11-17,Accessories,Email,My refund request is still pending.,Refund,Neutral,High,1,4,1,Resolved
+CMP0330,CUST0100,2025-10-29,Beauty,Website,The product arrived damaged. I am very unacceptable.,Product Quality,Negative,High,1,1,11,Open
+CMP0331,CUST0067,2025-06-14,Accessories,Phone,My order has not arrived yet. I am very angry.,Delivery,Negative,Medium,1,2,1,In Progress
+CMP0332,CUST0155,2026-05-18,Accessories,Chat,The website is not loading properly. I am very angry.,Technical,Negative,Medium,1,1,6,Open
+CMP0333,CUST0213,2026-07-11,Accessories,Social Media,I have contacted support several times without a solution. I am very terrible.,Customer Service,Negative,Critical,0,1,2,In Progress
+CMP0334,CUST0288,2025-01-10,Electronics,Phone,My order has not arrived yet. I am very disappointed.,Delivery,Negative,Medium,0,2,8,Open
+CMP0335,CUST0198,2025-09-20,Accessories,Phone,I am unable to reset my password. I am very terrible.,Account,Negative,Critical,1,1,1,Resolved
+CMP0336,CUST0165,2026-06-11,Electronics,Email,The customer service team was unhelpful. I am very frustrated.,Customer Service,Negative,Medium,0,1,3,Resolved
+CMP0337,CUST0106,2026-07-05,Beauty,Email,I have not received my refund. I am very terrible.,Refund,Negative,High,0,1,12,Resolved
+CMP0338,CUST0129,2026-07-26,Electronics,Chat,My order has not arrived yet. I am very disappointed.,Delivery,Negative,Low,0,1,14,Open
+CMP0339,CUST0274,2025-01-07,Accessories,Email,The item quality is very poor. I am very unacceptable.,Product Quality,Negative,Medium,0,1,13,Resolved
+CMP0340,CUST0045,2025-10-16,Beauty,Social Media,I have not received my refund. I am very angry.,Refund,Negative,Medium,0,2,7,Resolved
+CMP0341,CUST0152,2025-05-28,Home,Phone,There is an incorrect amount on my invoice.,Billing,Neutral,Medium,1,5,1,Resolved
+CMP0342,CUST0281,2025-03-29,Home,Website,I have contacted support several times without a solution.,Customer Service,Neutral,Low,1,5,12,Resolved
+CMP0343,CUST0095,2025-08-15,Accessories,Phone,My account was blocked unexpectedly.,Account,Neutral,Critical,0,2,4,Open
+CMP0344,CUST0149,2025-03-10,Home,Email,My delivery is delayed and there is no update. I am very angry.,Delivery,Negative,Critical,1,1,4,Resolved
+CMP0345,CUST0036,2025-07-18,Home,Social Media,Please process my refund immediately. I am very disappointed.,Refund,Negative,Low,0,2,8,In Progress
+CMP0346,CUST0087,2025-01-05,Home,Website,My refund request is still pending. I am very frustrated.,Refund,Negative,Medium,1,2,13,Open
+CMP0347,CUST0237,2026-04-02,Home,Phone,I am unable to reset my password. I am very disappointed.,Account,Negative,High,0,2,8,Resolved
+CMP0348,CUST0135,2025-03-20,Electronics,Email,I was charged twice for my recent order. I am very angry.,Billing,Negative,High,0,1,14,Resolved
+CMP0349,CUST0279,2026-07-07,Beauty,Website,I cannot update my account details. I am very frustrated.,Account,Negative,Medium,0,2,6,In Progress
+CMP0350,CUST0258,2025-01-11,Clothing,Chat,My delivery is delayed and there is no update. I am very disappointed.,Delivery,Negative,Low,0,2,11,Open
+CMP0351,CUST0184,2025-02-11,Clothing,Social Media,I have contacted support several times without a solution.,Customer Service,Neutral,Medium,0,4,4,Open
+CMP0352,CUST0241,2026-04-11,Electronics,Email,The item quality is very poor.,Product Quality,Neutral,High,1,4,11,In Progress
+CMP0353,CUST0193,2026-01-23,Home,Chat,My payment was deducted but the order failed. I am very disappointed.,Billing,Negative,High,1,1,11,Open
+CMP0354,CUST0247,2025-01-07,Accessories,Website,Please process my refund immediately. I am very terrible.,Refund,Negative,High,1,2,8,Open
+CMP0355,CUST0061,2025-08-24,Beauty,Phone,My order has not arrived yet. I am very disappointed.,Delivery,Negative,Medium,0,2,12,Open
+CMP0356,CUST0023,2025-05-11,Accessories,Chat,The website is not loading properly. I am very terrible.,Technical,Negative,High,1,1,3,Open
+CMP0357,CUST0265,2026-02-20,Accessories,Chat,I am unable to reset my password. The support team was excellent.,Account,Positive,Low,0,4,11,Open
+CMP0358,CUST0247,2025-06-24,Clothing,Social Media,I am unable to reset my password. I am very disappointed.,Account,Negative,Critical,0,2,10,Open
+CMP0359,CUST0233,2025-03-12,Clothing,Social Media,I have contacted support several times without a solution. I am very terrible.,Customer Service,Negative,High,1,2,7,Open
+CMP0360,CUST0050,2025-07-01,Beauty,Chat,I was charged twice for my recent order.,Billing,Neutral,Critical,1,2,10,Open
+CMP0361,CUST0221,2026-06-19,Beauty,Phone,I have contacted support several times without a solution. I am very angry.,Customer Service,Negative,Low,0,1,14,Open
+CMP0362,CUST0218,2025-05-18,Home,Social Media,I am unable to reset my password. I am very unacceptable.,Account,Negative,High,1,1,13,Open
+CMP0363,CUST0097,2025-01-06,Electronics,Chat,Nobody is responding to my support request.,Customer Service,Neutral,Critical,1,3,9,Open
+CMP0364,CUST0055,2025-06-08,Beauty,Chat,I have not received my refund. I am very terrible.,Refund,Negative,High,1,2,5,In Progress
+CMP0365,CUST0283,2026-07-25,Beauty,Website,I have contacted support several times without a solution. I am very disappointed.,Customer Service,Negative,High,1,2,6,Resolved
+CMP0366,CUST0071,2025-05-02,Clothing,Social Media,Please process my refund immediately.,Refund,Neutral,Medium,1,4,13,Resolved
+CMP0367,CUST0027,2025-06-14,Beauty,Email,My order has not arrived yet.,Delivery,Neutral,Medium,1,5,13,Open
+CMP0368,CUST0190,2025-03-23,Accessories,Email,Nobody is responding to my support request. I am very frustrated.,Customer Service,Negative,Medium,0,1,12,In Progress
+CMP0369,CUST0225,2025-01-11,Clothing,Chat,The website is not loading properly. I am very disappointed.,Technical,Negative,High,0,2,5,Open
+CMP0370,CUST0001,2025-06-11,Electronics,Phone,My payment was deducted but the order failed. I am very terrible.,Billing,Negative,High,0,1,13,In Progress
+CMP0371,CUST0282,2025-10-19,Accessories,Chat,The product stopped working after two days. I am very frustrated.,Product Quality,Negative,Medium,0,1,6,In Progress
+CMP0372,CUST0295,2025-01-05,Home,Website,The customer service team was unhelpful.,Customer Service,Neutral,Critical,1,4,7,Resolved
+CMP0373,CUST0276,2026-08-12,Home,Social Media,My payment was deducted but the order failed. The support team was resolved.,Billing,Positive,Medium,0,5,7,Resolved
+CMP0374,CUST0133,2025-03-11,Beauty,Website,The application keeps crashing. I am very unacceptable.,Technical,Negative,High,0,1,11,Resolved
+CMP0375,CUST0148,2025-04-06,Beauty,Phone,The package was delivered to the wrong address. I am very disappointed.,Delivery,Negative,High,0,1,2,Resolved
+CMP0376,CUST0256,2025-07-24,Clothing,Website,The package was delivered to the wrong address. I am very terrible.,Delivery,Negative,Critical,1,1,14,In Progress
+CMP0377,CUST0055,2025-05-03,Electronics,Social Media,My order has not arrived yet.,Delivery,Neutral,Medium,1,2,10,Open
+CMP0378,CUST0252,2025-07-07,Accessories,Phone,I have contacted support several times without a solution. I am very unacceptable.,Customer Service,Negative,Medium,1,2,7,Open
+CMP0379,CUST0277,2025-02-03,Accessories,Phone,I have contacted support several times without a solution.,Customer Service,Neutral,High,1,4,7,Resolved
+CMP0380,CUST0007,2025-08-04,Beauty,Chat,Nobody is responding to my support request. I am very angry.,Customer Service,Negative,High,1,1,2,In Progress
+CMP0381,CUST0176,2026-01-10,Clothing,Social Media,The product stopped working after two days. I am very terrible.,Product Quality,Negative,High,0,2,7,Open
+CMP0382,CUST0293,2025-05-15,Accessories,Website,The website is not loading properly. I am very disappointed.,Technical,Negative,Critical,1,1,14,Open
+CMP0383,CUST0077,2026-04-30,Electronics,Website,My account was blocked unexpectedly. I am very frustrated.,Account,Negative,Medium,1,1,7,In Progress
+CMP0384,CUST0204,2025-04-12,Clothing,Email,My delivery is delayed and there is no update. I am very disappointed.,Delivery,Negative,High,1,1,4,In Progress
+CMP0385,CUST0177,2025-01-21,Beauty,Email,The website is not loading properly. The support team was resolved.,Technical,Positive,Medium,1,5,6,Resolved
+CMP0386,CUST0262,2026-05-15,Beauty,Email,I have not received my refund. I am very frustrated.,Refund,Negative,Medium,1,2,7,Resolved
+CMP0387,CUST0037,2025-03-23,Clothing,Phone,The item quality is very poor. I am very terrible.,Product Quality,Negative,Critical,1,2,4,In Progress
+CMP0388,CUST0228,2026-01-07,Accessories,Chat,The product stopped working after two days.,Product Quality,Neutral,Medium,1,3,8,In Progress
+CMP0389,CUST0086,2026-02-11,Electronics,Email,My order has not arrived yet. I am very terrible.,Delivery,Negative,High,1,1,2,In Progress
+CMP0390,CUST0080,2025-03-28,Beauty,Phone,I have not received my refund. The support team was satisfied.,Refund,Positive,High,0,5,4,Open
+CMP0391,CUST0183,2025-11-30,Beauty,Social Media,My account was blocked unexpectedly. I am very terrible.,Account,Negative,Low,0,1,14,Resolved
+CMP0392,CUST0269,2026-07-01,Home,Phone,The product stopped working after two days. I am very frustrated.,Product Quality,Negative,Medium,1,2,8,Resolved
+CMP0393,CUST0001,2026-06-20,Clothing,Phone,My order has not arrived yet. I am very disappointed.,Delivery,Negative,Medium,0,1,5,In Progress
+CMP0394,CUST0221,2025-10-27,Accessories,Website,I have not received my refund. I am very unacceptable.,Refund,Negative,Critical,1,1,13,Open
+CMP0395,CUST0128,2025-06-17,Beauty,Social Media,Please process my refund immediately.,Refund,Neutral,Critical,1,4,4,In Progress
+CMP0396,CUST0212,2025-07-12,Electronics,Website,There is an incorrect amount on my invoice. I am very frustrated.,Billing,Negative,High,1,2,3,In Progress
+CMP0397,CUST0010,2025-06-05,Electronics,Chat,My payment was deducted but the order failed. I am very unacceptable.,Billing,Negative,Medium,1,2,1,Open
+CMP0398,CUST0047,2025-06-04,Electronics,Social Media,There is an incorrect amount on my invoice.,Billing,Neutral,High,0,2,4,In Progress
+CMP0399,CUST0042,2025-05-30,Electronics,Phone,I cannot log in to my account. I am very unacceptable.,Technical,Negative,Critical,1,2,13,In Progress
+CMP0400,CUST0063,2025-09-12,Beauty,Social Media,My payment was deducted but the order failed. I am very terrible.,Billing,Negative,Critical,1,1,4,Resolved
+CMP0401,CUST0160,2025-11-27,Clothing,Email,I was charged twice for my recent order. I am very angry.,Billing,Negative,High,0,2,12,Resolved
+CMP0402,CUST0027,2025-08-12,Electronics,Website,I have not received my refund.,Refund,Neutral,High,0,3,11,In Progress
+CMP0403,CUST0125,2025-01-10,Electronics,Chat,The product arrived damaged.,Product Quality,Neutral,Medium,0,4,13,Resolved
+CMP0404,CUST0047,2025-12-13,Electronics,Email,The website is not loading properly. I am very disappointed.,Technical,Negative,High,0,2,6,Resolved
+CMP0405,CUST0225,2025-07-17,Electronics,Social Media,My delivery is delayed and there is no update. I am very angry.,Delivery,Negative,Low,0,2,6,Resolved
+CMP0406,CUST0098,2026-08-04,Clothing,Chat,The package was delivered to the wrong address. I am very unacceptable.,Delivery,Negative,High,1,2,6,In Progress
+CMP0407,CUST0272,2025-06-08,Beauty,Phone,My account was blocked unexpectedly.,Account,Neutral,High,0,1,14,In Progress
+CMP0408,CUST0123,2025-11-25,Electronics,Chat,Please process my refund immediately. I am very frustrated.,Refund,Negative,Medium,0,2,14,In Progress
+CMP0409,CUST0165,2025-04-24,Electronics,Chat,My delivery is delayed and there is no update. I am very frustrated.,Delivery,Negative,Medium,1,2,11,Open
+CMP0410,CUST0099,2025-04-12,Electronics,Chat,I was charged twice for my recent order.,Billing,Neutral,Low,0,4,11,In Progress
+CMP0411,CUST0007,2025-08-02,Beauty,Email,My account was blocked unexpectedly. I am very frustrated.,Account,Negative,Medium,1,1,8,Resolved
+CMP0412,CUST0271,2025-02-11,Electronics,Phone,There is an incorrect amount on my invoice. I am very unacceptable.,Billing,Negative,High,0,2,2,Open
+CMP0413,CUST0099,2026-06-23,Clothing,Chat,I have not received my refund.,Refund,Neutral,Medium,1,2,11,Open
+CMP0414,CUST0054,2025-06-20,Clothing,Chat,My refund request is still pending. I am very angry.,Refund,Negative,High,1,2,7,Resolved
+CMP0415,CUST0162,2026-07-18,Home,Phone,The product stopped working after two days.,Product Quality,Neutral,Critical,1,3,7,Resolved
+CMP0416,CUST0185,2026-04-09,Beauty,Social Media,The website is not loading properly. I am very terrible.,Technical,Negative,High,0,2,1,Resolved
+CMP0417,CUST0114,2025-08-08,Home,Email,There is an incorrect amount on my invoice. I am very frustrated.,Billing,Negative,Low,1,2,13,Resolved
+CMP0418,CUST0236,2025-12-31,Clothing,Website,The customer service team was unhelpful. I am very frustrated.,Customer Service,Negative,High,0,1,5,In Progress
+CMP0419,CUST0205,2026-08-06,Clothing,Email,I have not received my refund.,Refund,Neutral,High,0,5,12,In Progress
+CMP0420,CUST0154,2025-02-08,Accessories,Social Media,The customer service team was unhelpful.,Customer Service,Neutral,High,0,5,2,Open
+CMP0421,CUST0196,2025-02-25,Home,Chat,The customer service team was unhelpful. I am very unacceptable.,Customer Service,Negative,Medium,0,1,1,In Progress
+CMP0422,CUST0026,2026-02-07,Beauty,Chat,My refund request is still pending.,Refund,Neutral,High,0,2,10,Resolved
+CMP0423,CUST0293,2025-02-20,Accessories,Social Media,I was charged twice for my recent order. I am very unacceptable.,Billing,Negative,Low,1,2,5,Open
+CMP0424,CUST0250,2026-02-09,Accessories,Website,The website is not loading properly. I am very terrible.,Technical,Negative,High,1,1,9,Resolved
+CMP0425,CUST0295,2025-04-02,Electronics,Social Media,I am unable to reset my password.,Account,Neutral,Low,1,3,7,In Progress
+CMP0426,CUST0227,2025-05-30,Beauty,Email,The product arrived damaged. I am very frustrated.,Product Quality,Negative,High,1,2,15,Open
+CMP0427,CUST0148,2025-01-15,Home,Email,My delivery is delayed and there is no update. I am very angry.,Delivery,Negative,Low,0,1,5,In Progress
+CMP0428,CUST0073,2025-01-19,Beauty,Chat,The application keeps crashing. I am very frustrated.,Technical,Negative,Medium,1,2,15,Resolved
+CMP0429,CUST0139,2025-02-24,Beauty,Email,I have not received my refund.,Refund,Neutral,Low,0,5,2,In Progress
+CMP0430,CUST0119,2026-01-25,Accessories,Email,My account was blocked unexpectedly. I am very disappointed.,Account,Negative,Critical,0,2,15,In Progress
+CMP0431,CUST0021,2025-09-11,Accessories,Phone,The website is not loading properly. I am very terrible.,Technical,Negative,Medium,1,1,6,In Progress
+CMP0432,CUST0155,2025-08-30,Accessories,Phone,The website is not loading properly.,Technical,Neutral,Medium,1,3,13,Open
+CMP0433,CUST0175,2026-02-07,Clothing,Email,My account was blocked unexpectedly. I am very angry.,Account,Negative,Critical,1,1,12,In Progress
+CMP0434,CUST0169,2026-04-05,Accessories,Website,My refund request is still pending. I am very terrible.,Refund,Negative,Medium,0,2,4,Resolved
+CMP0435,CUST0221,2025-05-29,Accessories,Website,My delivery is delayed and there is no update. I am very terrible.,Delivery,Negative,Critical,1,1,6,Open
+CMP0436,CUST0212,2026-02-26,Home,Social Media,My refund request is still pending. I am very angry.,Refund,Negative,Medium,0,2,12,Resolved
+CMP0437,CUST0014,2025-10-01,Accessories,Chat,My account was blocked unexpectedly.,Account,Neutral,Medium,0,2,10,Open
+CMP0438,CUST0069,2026-05-30,Accessories,Social Media,I have not received my refund.,Refund,Neutral,Low,0,4,12,Resolved
+CMP0439,CUST0017,2026-02-23,Electronics,Phone,The product arrived damaged. I am very unacceptable.,Product Quality,Negative,Medium,0,1,7,Open
+CMP0440,CUST0167,2026-04-14,Clothing,Social Media,I am unable to reset my password. I am very terrible.,Account,Negative,Low,1,2,7,Open
+CMP0441,CUST0232,2026-04-13,Electronics,Website,My refund request is still pending. I am very disappointed.,Refund,Negative,Medium,0,1,9,Resolved
+CMP0442,CUST0226,2026-02-12,Home,Phone,The website is not loading properly. The support team was satisfied.,Technical,Positive,High,0,5,8,Open
+CMP0443,CUST0047,2026-05-28,Electronics,Website,I cannot log in to my account. I am very angry.,Technical,Negative,High,0,2,13,Resolved
+CMP0444,CUST0092,2026-04-10,Accessories,Website,I am unable to reset my password.,Account,Neutral,Medium,1,1,15,In Progress
+CMP0445,CUST0231,2026-01-07,Electronics,Chat,There is an incorrect amount on my invoice. I am very terrible.,Billing,Negative,High,0,1,12,In Progress
+CMP0446,CUST0172,2026-08-03,Clothing,Website,I am unable to reset my password. I am very terrible.,Account,Negative,Medium,1,1,14,Open
+CMP0447,CUST0061,2025-05-15,Clothing,Email,My delivery is delayed and there is no update. The support team was resolved.,Delivery,Positive,Medium,1,4,10,In Progress
+CMP0448,CUST0122,2025-08-11,Accessories,Social Media,There is an incorrect amount on my invoice. I am very unacceptable.,Billing,Negative,High,0,2,8,In Progress
+CMP0449,CUST0026,2025-07-09,Clothing,Email,The application keeps crashing. I am very angry.,Technical,Negative,Medium,1,1,11,In Progress
+CMP0450,CUST0026,2025-04-22,Beauty,Website,I was charged twice for my recent order. I am very frustrated.,Billing,Negative,High,1,1,3,Resolved
+CMP0451,CUST0019,2025-04-06,Home,Phone,The product stopped working after two days. I am very frustrated.,Product Quality,Negative,High,0,2,6,In Progress
+CMP0452,CUST0141,2025-12-04,Accessories,Social Media,Nobody is responding to my support request. I am very frustrated.,Customer Service,Negative,Low,1,1,9,Open
+CMP0453,CUST0219,2025-11-21,Home,Chat,I cannot update my account details. I am very angry.,Account,Negative,High,0,2,10,Resolved
+CMP0454,CUST0120,2025-10-25,Clothing,Email,The product arrived damaged. I am very unacceptable.,Product Quality,Negative,High,1,1,2,Open
+CMP0455,CUST0171,2025-12-25,Accessories,Website,The website is not loading properly. I am very terrible.,Technical,Negative,High,1,1,1,Resolved
+CMP0456,CUST0260,2026-07-18,Home,Email,My delivery is delayed and there is no update.,Delivery,Neutral,High,1,3,2,Resolved
+CMP0457,CUST0170,2025-12-13,Beauty,Social Media,The item quality is very poor. I am very frustrated.,Product Quality,Negative,High,0,1,13,Open
+CMP0458,CUST0029,2026-06-18,Home,Chat,I cannot update my account details. I am very unacceptable.,Account,Negative,Critical,1,2,12,Resolved
+CMP0459,CUST0077,2025-10-15,Electronics,Phone,The product stopped working after two days. I am very terrible.,Product Quality,Negative,High,1,1,7,Resolved
+CMP0460,CUST0017,2025-10-06,Beauty,Email,I have not received my refund. I am very unacceptable.,Refund,Negative,Medium,0,2,8,Open
+CMP0461,CUST0192,2025-02-08,Clothing,Email,The item quality is very poor. I am very disappointed.,Product Quality,Negative,Medium,1,1,8,Resolved
+CMP0462,CUST0168,2025-05-27,Electronics,Chat,There is an incorrect amount on my invoice. I am very terrible.,Billing,Negative,Medium,1,2,11,Open
+CMP0463,CUST0023,2025-03-31,Home,Social Media,My delivery is delayed and there is no update. The support team was satisfied.,Delivery,Positive,High,0,5,15,Open
+CMP0464,CUST0103,2025-07-17,Home,Phone,My payment was deducted but the order failed. I am very disappointed.,Billing,Negative,Low,1,2,9,In Progress
+CMP0465,CUST0287,2026-06-11,Electronics,Website,The customer service team was unhelpful. I am very disappointed.,Customer Service,Negative,Low,1,1,9,In Progress
+CMP0466,CUST0126,2025-06-25,Electronics,Phone,Please process my refund immediately.,Refund,Neutral,Critical,1,5,10,In Progress
+CMP0467,CUST0028,2025-03-30,Beauty,Social Media,Please process my refund immediately. The support team was good.,Refund,Positive,Medium,0,5,3,Resolved
+CMP0468,CUST0274,2025-03-22,Beauty,Chat,My refund request is still pending. I am very unacceptable.,Refund,Negative,High,1,1,3,Open
+CMP0469,CUST0115,2025-05-28,Accessories,Phone,I have contacted support several times without a solution. I am very unacceptable.,Customer Service,Negative,Medium,1,1,15,In Progress
+CMP0470,CUST0016,2025-03-08,Beauty,Email,The application keeps crashing. I am very disappointed.,Technical,Negative,High,1,2,6,In Progress
+CMP0471,CUST0053,2026-02-20,Electronics,Phone,The application keeps crashing.,Technical,Neutral,Medium,0,5,9,Resolved
+CMP0472,CUST0281,2025-06-12,Beauty,Social Media,There is an incorrect amount on my invoice. I am very unacceptable.,Billing,Negative,High,0,1,2,In Progress
+CMP0473,CUST0089,2025-03-21,Accessories,Social Media,My delivery is delayed and there is no update. I am very unacceptable.,Delivery,Negative,High,1,1,2,Resolved
+CMP0474,CUST0036,2025-04-22,Accessories,Social Media,Please process my refund immediately. I am very angry.,Refund,Negative,High,0,2,6,In Progress
+CMP0475,CUST0232,2026-06-29,Home,Social Media,I am unable to reset my password. The support team was helpful.,Account,Positive,High,0,4,10,Resolved
+CMP0476,CUST0156,2026-03-22,Home,Email,The application keeps crashing.,Technical,Neutral,Critical,1,5,10,Open
+CMP0477,CUST0001,2026-07-28,Home,Email,My refund request is still pending. I am very terrible.,Refund,Negative,Critical,0,1,14,In Progress
+CMP0478,CUST0196,2026-02-20,Beauty,Social Media,Nobody is responding to my support request.,Customer Service,Neutral,High,1,3,9,Open
+CMP0479,CUST0148,2025-05-09,Clothing,Email,I cannot update my account details. I am very terrible.,Account,Negative,High,1,1,2,Resolved
+CMP0480,CUST0213,2026-04-12,Accessories,Social Media,I was charged twice for my recent order. I am very unacceptable.,Billing,Negative,High,0,1,10,Open
+CMP0481,CUST0004,2026-08-15,Beauty,Website,The website is not loading properly. I am very unacceptable.,Technical,Negative,Medium,0,2,12,Resolved
+CMP0482,CUST0189,2025-04-26,Accessories,Social Media,The item quality is very poor. I am very frustrated.,Product Quality,Negative,Medium,0,2,12,Open
+CMP0483,CUST0126,2026-04-29,Electronics,Chat,My delivery is delayed and there is no update. I am very disappointed.,Delivery,Negative,Medium,0,1,13,Resolved
+CMP0484,CUST0263,2026-04-26,Accessories,Phone,The product stopped working after two days. The support team was resolved.,Product Quality,Positive,High,0,5,7,In Progress
+CMP0485,CUST0134,2025-03-04,Beauty,Chat,The customer service team was unhelpful.,Customer Service,Neutral,Low,1,5,3,Resolved
+CMP0486,CUST0259,2025-03-20,Home,Phone,My payment was deducted but the order failed. I am very frustrated.,Billing,Negative,Low,1,1,3,Resolved
+CMP0487,CUST0229,2026-01-14,Clothing,Phone,The item quality is very poor. I am very angry.,Product Quality,Negative,High,0,1,13,Resolved
+CMP0488,CUST0044,2025-05-29,Accessories,Website,The package was delivered to the wrong address.,Delivery,Neutral,High,0,3,14,In Progress
+CMP0489,CUST0028,2025-09-28,Electronics,Email,The customer service team was unhelpful. I am very terrible.,Customer Service,Negative,High,0,2,3,In Progress
+CMP0490,CUST0075,2026-06-28,Beauty,Email,I cannot log in to my account. I am very frustrated.,Technical,Negative,Medium,1,2,5,In Progress
+CMP0491,CUST0222,2025-10-07,Home,Phone,The website is not loading properly. I am very frustrated.,Technical,Negative,High,0,2,5,Open
+CMP0492,CUST0267,2025-12-12,Clothing,Phone,The product stopped working after two days. I am very unacceptable.,Product Quality,Negative,High,0,1,9,Open
+CMP0493,CUST0113,2025-10-18,Home,Website,I cannot update my account details. I am very angry.,Account,Negative,Medium,0,2,1,Open
+CMP0494,CUST0062,2025-03-30,Accessories,Website,I have not received my refund. The support team was excellent.,Refund,Positive,High,0,4,7,Resolved
+CMP0495,CUST0240,2025-03-19,Beauty,Phone,I have contacted support several times without a solution. I am very terrible.,Customer Service,Negative,Critical,0,2,13,In Progress
+CMP0496,CUST0196,2026-02-02,Home,Email,I am unable to reset my password. I am very disappointed.,Account,Negative,Medium,0,1,5,In Progress
+CMP0497,CUST0074,2026-07-08,Beauty,Website,The package was delivered to the wrong address. The support team was helpful.,Delivery,Positive,High,0,4,10,Resolved
+CMP0498,CUST0229,2025-01-20,Beauty,Website,There is an incorrect amount on my invoice. I am very angry.,Billing,Negative,Low,0,2,11,Resolved
+CMP0499,CUST0264,2026-05-18,Beauty,Social Media,I was charged twice for my recent order. I am very disappointed.,Billing,Negative,Medium,1,1,7,Resolved
+CMP0500,CUST0171,2025-11-07,Beauty,Email,Nobody is responding to my support request. I am very angry.,Customer Service,Negative,Medium,1,2,11,Resolved
+CMP0501,CUST0091,2026-07-22,Electronics,Social Media,There is an incorrect amount on my invoice. I am very disappointed.,Billing,Negative,Low,1,1,11,Open
+CMP0502,CUST0225,2025-07-14,Clothing,Email,The product stopped working after two days. I am very angry.,Product Quality,Negative,High,1,1,4,Open
+CMP0503,CUST0274,2026-04-06,Electronics,Email,I am unable to reset my password.,Account,Neutral,Medium,1,4,6,Open
+CMP0504,CUST0297,2025-08-27,Electronics,Email,The product stopped working after two days. The support team was good.,Product Quality,Positive,Medium,1,4,12,Open
+CMP0505,CUST0026,2025-11-11,Electronics,Social Media,The website is not loading properly. The support team was excellent.,Technical,Positive,Low,0,4,10,Open
+CMP0506,CUST0219,2025-12-12,Beauty,Phone,I have contacted support several times without a solution. The support team was good.,Customer Service,Positive,Low,0,4,2,Resolved
+CMP0507,CUST0089,2025-12-10,Electronics,Email,My refund request is still pending.,Refund,Neutral,High,0,1,5,Open
+CMP0508,CUST0125,2026-08-19,Electronics,Website,The customer service team was unhelpful.,Customer Service,Neutral,Medium,0,4,2,Resolved
+CMP0509,CUST0092,2025-04-02,Accessories,Phone,Please process my refund immediately. I am very angry.,Refund,Negative,Critical,0,1,7,Resolved
+CMP0510,CUST0211,2025-09-02,Clothing,Chat,The customer service team was unhelpful. I am very terrible.,Customer Service,Negative,Low,1,2,12,Open
+CMP0511,CUST0003,2026-07-26,Clothing,Website,I have not received my refund. I am very frustrated.,Refund,Negative,Critical,1,2,2,Resolved
+CMP0512,CUST0028,2025-07-18,Electronics,Website,My payment was deducted but the order failed. I am very frustrated.,Billing,Negative,High,1,2,11,In Progress
+CMP0513,CUST0146,2025-08-03,Beauty,Phone,The application keeps crashing.,Technical,Neutral,Critical,0,3,6,Resolved
+CMP0514,CUST0249,2026-06-12,Electronics,Email,The customer service team was unhelpful. The support team was good.,Customer Service,Positive,Critical,0,4,15,Open
+CMP0515,CUST0167,2025-08-22,Electronics,Website,My account was blocked unexpectedly. I am very disappointed.,Account,Negative,Medium,1,1,12,In Progress
+CMP0516,CUST0075,2025-08-10,Accessories,Social Media,Nobody is responding to my support request. I am very terrible.,Customer Service,Negative,Low,1,2,3,In Progress
+CMP0517,CUST0066,2025-02-02,Accessories,Email,The product arrived damaged. I am very terrible.,Product Quality,Negative,High,1,2,5,Open
+CMP0518,CUST0088,2026-08-15,Accessories,Website,There is an incorrect amount on my invoice. I am very terrible.,Billing,Negative,High,0,1,2,In Progress
+CMP0519,CUST0220,2025-09-10,Clothing,Phone,I have contacted support several times without a solution. I am very terrible.,Customer Service,Negative,High,1,1,7,Resolved
+CMP0520,CUST0241,2026-06-01,Electronics,Social Media,My delivery is delayed and there is no update. I am very frustrated.,Delivery,Negative,Critical,1,1,9,In Progress
+CMP0521,CUST0209,2025-08-12,Clothing,Phone,The website is not loading properly. I am very unacceptable.,Technical,Negative,Medium,0,1,5,Open
+CMP0522,CUST0233,2026-04-20,Clothing,Social Media,I cannot update my account details. The support team was resolved.,Account,Positive,Medium,1,4,3,In Progress
+CMP0523,CUST0272,2025-02-03,Home,Social Media,My account was blocked unexpectedly. I am very angry.,Account,Negative,Critical,0,2,13,In Progress
+CMP0524,CUST0029,2026-06-12,Home,Email,I am unable to reset my password. I am very terrible.,Account,Negative,High,0,2,2,In Progress
+CMP0525,CUST0071,2025-12-09,Clothing,Chat,The item quality is very poor. I am very disappointed.,Product Quality,Negative,Medium,0,1,2,Resolved
+CMP0526,CUST0181,2025-10-01,Accessories,Social Media,The website is not loading properly. I am very frustrated.,Technical,Negative,Critical,0,2,5,Open
+CMP0527,CUST0232,2026-01-12,Electronics,Website,There is an incorrect amount on my invoice. I am very unacceptable.,Billing,Negative,High,0,2,15,In Progress
+CMP0528,CUST0142,2025-04-25,Clothing,Social Media,I was charged twice for my recent order. I am very terrible.,Billing,Negative,Medium,0,1,3,Open
+CMP0529,CUST0216,2026-03-31,Electronics,Phone,My refund request is still pending. The support team was satisfied.,Refund,Positive,Critical,0,5,4,Open
+CMP0530,CUST0168,2026-05-13,Accessories,Chat,I was charged twice for my recent order. I am very frustrated.,Billing,Negative,High,1,2,14,Resolved
+CMP0531,CUST0117,2026-05-11,Home,Phone,I cannot log in to my account. I am very terrible.,Technical,Negative,Critical,1,2,13,Open
+CMP0532,CUST0147,2025-07-06,Clothing,Website,The package was delivered to the wrong address.,Delivery,Neutral,Critical,0,5,3,Open
+CMP0533,CUST0106,2026-07-30,Electronics,Phone,I was charged twice for my recent order. I am very frustrated.,Billing,Negative,Low,1,1,6,Open
+CMP0534,CUST0256,2025-05-29,Beauty,Phone,The item quality is very poor. I am very terrible.,Product Quality,Negative,High,0,2,3,Open
+CMP0535,CUST0294,2025-05-31,Accessories,Social Media,I am unable to reset my password. I am very disappointed.,Account,Negative,High,1,2,6,Resolved
+CMP0536,CUST0206,2025-08-14,Beauty,Phone,My payment was deducted but the order failed. I am very angry.,Billing,Negative,Low,0,1,2,In Progress
+CMP0537,CUST0043,2026-07-06,Beauty,Email,My payment was deducted but the order failed. I am very frustrated.,Billing,Negative,High,1,1,9,In Progress
+CMP0538,CUST0076,2026-03-14,Home,Social Media,The package was delivered to the wrong address. I am very frustrated.,Delivery,Negative,High,0,2,6,Open
+CMP0539,CUST0213,2026-03-30,Home,Website,The item quality is very poor. I am very unacceptable.,Product Quality,Negative,Critical,0,2,13,Resolved
+CMP0540,CUST0156,2026-05-02,Accessories,Phone,The website is not loading properly. I am very terrible.,Technical,Negative,High,0,1,2,Resolved
+CMP0541,CUST0285,2026-04-19,Accessories,Website,The customer service team was unhelpful. The support team was satisfied.,Customer Service,Positive,High,1,4,4,Open
+CMP0542,CUST0156,2026-05-21,Accessories,Social Media,The customer service team was unhelpful.,Customer Service,Neutral,Medium,1,5,4,Open
+CMP0543,CUST0148,2026-03-04,Clothing,Social Media,Nobody is responding to my support request.,Customer Service,Neutral,Medium,1,1,15,Resolved
+CMP0544,CUST0298,2026-05-08,Accessories,Social Media,I cannot update my account details. The support team was resolved.,Account,Positive,Medium,0,5,14,In Progress
+CMP0545,CUST0298,2025-03-01,Clothing,Phone,I am unable to reset my password. I am very angry.,Account,Negative,Medium,0,1,8,Resolved
+CMP0546,CUST0025,2025-10-24,Home,Chat,The package was delivered to the wrong address.,Delivery,Neutral,Medium,1,3,11,Open
+CMP0547,CUST0162,2025-11-05,Home,Phone,I have not received my refund. I am very terrible.,Refund,Negative,High,0,2,2,Resolved
+CMP0548,CUST0211,2025-12-15,Clothing,Email,Please process my refund immediately. I am very angry.,Refund,Negative,Low,1,2,4,Open
+CMP0549,CUST0040,2025-04-30,Clothing,Email,I have not received my refund. I am very frustrated.,Refund,Negative,High,0,2,8,In Progress
+CMP0550,CUST0015,2025-05-02,Clothing,Website,The product stopped working after two days. I am very unacceptable.,Product Quality,Negative,Critical,1,2,14,Resolved
+CMP0551,CUST0218,2025-04-25,Electronics,Email,My delivery is delayed and there is no update.,Delivery,Neutral,Low,0,1,13,In Progress
+CMP0552,CUST0130,2025-02-14,Electronics,Phone,The customer service team was unhelpful. The support team was good.,Customer Service,Positive,Low,0,4,11,Open
+CMP0553,CUST0015,2025-04-03,Clothing,Phone,Nobody is responding to my support request. I am very frustrated.,Customer Service,Negative,Medium,0,2,10,In Progress
+CMP0554,CUST0271,2025-08-11,Clothing,Phone,The product arrived damaged. I am very frustrated.,Product Quality,Negative,Medium,0,1,3,Resolved
+CMP0555,CUST0226,2025-04-20,Clothing,Phone,My payment was deducted but the order failed. The support team was helpful.,Billing,Positive,Critical,1,4,7,In Progress
+CMP0556,CUST0239,2025-04-23,Accessories,Website,My delivery is delayed and there is no update.,Delivery,Neutral,Low,1,1,8,In Progress
+CMP0557,CUST0146,2026-04-13,Accessories,Phone,My account was blocked unexpectedly. I am very angry.,Account,Negative,Low,1,2,11,In Progress
+CMP0558,CUST0092,2025-01-14,Beauty,Email,My delivery is delayed and there is no update. I am very unacceptable.,Delivery,Negative,Medium,0,2,7,In Progress
+CMP0559,CUST0087,2025-03-08,Home,Website,My refund request is still pending. I am very angry.,Refund,Negative,Low,1,1,6,Open
+CMP0560,CUST0298,2025-10-07,Beauty,Phone,Please process my refund immediately.,Refund,Neutral,High,1,3,8,Resolved
+CMP0561,CUST0129,2026-05-17,Beauty,Website,Please process my refund immediately. I am very frustrated.,Refund,Negative,Medium,1,1,11,Open
+CMP0562,CUST0168,2025-06-06,Home,Chat,I was charged twice for my recent order. I am very angry.,Billing,Negative,Medium,0,2,10,Open
+CMP0563,CUST0255,2026-05-18,Accessories,Phone,Nobody is responding to my support request. I am very frustrated.,Customer Service,Negative,High,1,2,9,In Progress
+CMP0564,CUST0162,2026-01-21,Beauty,Social Media,I have contacted support several times without a solution. I am very angry.,Customer Service,Negative,Critical,0,2,1,Open
+CMP0565,CUST0069,2025-11-16,Beauty,Social Media,My delivery is delayed and there is no update. I am very disappointed.,Delivery,Negative,Critical,0,2,13,Open
+CMP0566,CUST0260,2025-02-27,Beauty,Phone,My refund request is still pending. I am very frustrated.,Refund,Negative,High,1,1,8,Resolved
+CMP0567,CUST0066,2026-01-11,Home,Chat,The website is not loading properly. I am very disappointed.,Technical,Negative,Medium,0,1,1,Resolved
+CMP0568,CUST0126,2025-09-11,Clothing,Phone,The item quality is very poor. The support team was resolved.,Product Quality,Positive,Critical,1,4,10,Open
+CMP0569,CUST0020,2026-04-17,Beauty,Chat,I cannot update my account details. I am very angry.,Account,Negative,Medium,0,2,9,In Progress
+CMP0570,CUST0166,2026-08-10,Electronics,Social Media,The product arrived damaged. I am very frustrated.,Product Quality,Negative,Low,1,2,2,Resolved
+CMP0571,CUST0187,2026-03-23,Clothing,Social Media,I cannot update my account details. I am very frustrated.,Account,Negative,High,1,2,11,Open
+CMP0572,CUST0206,2025-08-20,Accessories,Email,I have contacted support several times without a solution.,Customer Service,Neutral,Medium,1,5,12,Resolved
+CMP0573,CUST0178,2025-03-20,Home,Chat,My payment was deducted but the order failed. I am very angry.,Billing,Negative,High,1,1,13,In Progress
+CMP0574,CUST0281,2025-07-04,Electronics,Chat,The website is not loading properly. I am very terrible.,Technical,Negative,Medium,1,2,14,Open
+CMP0575,CUST0273,2026-03-21,Accessories,Email,Please process my refund immediately.,Refund,Neutral,Critical,1,3,9,Open
+CMP0576,CUST0211,2025-11-23,Electronics,Website,The item quality is very poor.,Product Quality,Neutral,Medium,1,4,14,In Progress
+CMP0577,CUST0059,2025-06-03,Clothing,Email,The item quality is very poor. I am very disappointed.,Product Quality,Negative,High,0,1,4,In Progress
+CMP0578,CUST0140,2025-05-20,Electronics,Phone,I cannot log in to my account. I am very unacceptable.,Technical,Negative,Medium,0,1,13,In Progress
+CMP0579,CUST0029,2025-03-27,Home,Chat,I am unable to reset my password.,Account,Neutral,Critical,1,1,5,Open
+CMP0580,CUST0293,2026-05-28,Electronics,Chat,I cannot log in to my account. I am very angry.,Technical,Negative,Medium,0,1,11,Resolved
+CMP0581,CUST0063,2025-11-17,Home,Chat,I have contacted support several times without a solution.,Customer Service,Neutral,Critical,0,5,12,In Progress
+CMP0582,CUST0141,2026-03-27,Beauty,Phone,I have contacted support several times without a solution. I am very unacceptable.,Customer Service,Negative,Medium,0,1,14,Resolved
+CMP0583,CUST0143,2025-05-29,Home,Social Media,There is an incorrect amount on my invoice. I am very angry.,Billing,Negative,Medium,1,1,12,In Progress
+CMP0584,CUST0283,2026-01-29,Home,Phone,The customer service team was unhelpful. The support team was excellent.,Customer Service,Positive,Low,0,5,15,Resolved
+CMP0585,CUST0047,2025-08-30,Home,Website,My payment was deducted but the order failed. I am very unacceptable.,Billing,Negative,Medium,1,2,14,Open
+CMP0586,CUST0242,2026-02-27,Home,Social Media,The website is not loading properly. I am very unacceptable.,Technical,Negative,High,1,2,15,Open
+CMP0587,CUST0233,2025-01-29,Electronics,Website,Nobody is responding to my support request. I am very frustrated.,Customer Service,Negative,Low,1,2,11,In Progress
+CMP0588,CUST0295,2025-03-26,Electronics,Website,I have contacted support several times without a solution.,Customer Service,Neutral,Medium,1,3,4,Resolved
+CMP0589,CUST0069,2025-09-24,Clothing,Chat,I am unable to reset my password. I am very frustrated.,Account,Negative,High,1,2,14,In Progress
+CMP0590,CUST0194,2026-08-08,Clothing,Email,The customer service team was unhelpful.,Customer Service,Neutral,Medium,0,4,1,Resolved
+CMP0591,CUST0026,2026-02-15,Accessories,Social Media,I am unable to reset my password. I am very angry.,Account,Negative,Critical,0,1,10,In Progress
+CMP0592,CUST0233,2026-05-22,Electronics,Website,My order has not arrived yet. I am very terrible.,Delivery,Negative,Critical,0,2,12,Open
+CMP0593,CUST0106,2025-08-09,Home,Website,The package was delivered to the wrong address.,Delivery,Neutral,Medium,0,4,7,Open
+CMP0594,CUST0299,2026-04-15,Electronics,Email,The application keeps crashing. The support team was resolved.,Technical,Positive,Medium,1,5,8,Open
+CMP0595,CUST0038,2025-04-08,Accessories,Email,The customer service team was unhelpful. I am very unacceptable.,Customer Service,Negative,High,1,2,1,In Progress
+CMP0596,CUST0259,2026-01-26,Home,Social Media,The package was delivered to the wrong address. I am very frustrated.,Delivery,Negative,Critical,0,2,11,In Progress
+CMP0597,CUST0068,2025-04-02,Home,Chat,My delivery is delayed and there is no update. The support team was helpful.,Delivery,Positive,Medium,1,5,7,Open
+CMP0598,CUST0145,2025-09-27,Accessories,Phone,The product arrived damaged. I am very terrible.,Product Quality,Negative,Medium,1,2,9,In Progress
+CMP0599,CUST0028,2025-07-13,Clothing,Email,The application keeps crashing. I am very unacceptable.,Technical,Negative,High,0,2,4,Open
+CMP0600,CUST0254,2025-02-11,Beauty,Phone,There is an incorrect amount on my invoice.,Billing,Neutral,High,1,1,12,Resolved
+CMP0601,CUST0093,2025-06-22,Accessories,Phone,I cannot log in to my account. I am very terrible.,Technical,Negative,Low,0,2,10,Resolved
+CMP0602,CUST0127,2026-05-26,Electronics,Phone,I have not received my refund. I am very angry.,Refund,Negative,High,0,1,1,In Progress
+CMP0603,CUST0079,2025-01-30,Electronics,Social Media,I am unable to reset my password.,Account,Neutral,Medium,0,3,14,Resolved
+CMP0604,CUST0232,2025-11-29,Accessories,Website,My account was blocked unexpectedly. I am very disappointed.,Account,Negative,High,0,1,4,Open
+CMP0605,CUST0196,2025-04-05,Beauty,Phone,I have contacted support several times without a solution.,Customer Service,Neutral,High,0,5,3,Open
+CMP0606,CUST0062,2025-11-02,Beauty,Social Media,The customer service team was unhelpful. The support team was helpful.,Customer Service,Positive,Medium,1,4,12,In Progress
+CMP0607,CUST0103,2026-05-17,Beauty,Social Media,I am unable to reset my password.,Account,Neutral,High,1,5,8,In Progress
+CMP0608,CUST0048,2025-02-11,Accessories,Phone,My refund request is still pending. I am very unacceptable.,Refund,Negative,High,0,2,8,Resolved
+CMP0609,CUST0224,2025-03-23,Beauty,Phone,My delivery is delayed and there is no update. I am very terrible.,Delivery,Negative,Critical,0,2,3,Open
+CMP0610,CUST0024,2026-06-10,Electronics,Chat,My account was blocked unexpectedly. I am very frustrated.,Account,Negative,Medium,0,1,7,In Progress
+CMP0611,CUST0258,2025-01-17,Electronics,Social Media,There is an incorrect amount on my invoice. I am very frustrated.,Billing,Negative,High,1,1,3,Open
+CMP0612,CUST0231,2025-09-29,Home,Website,The customer service team was unhelpful. The support team was satisfied.,Customer Service,Positive,Critical,1,5,4,Open
+CMP0613,CUST0003,2026-02-09,Electronics,Email,My payment was deducted but the order failed. I am very disappointed.,Billing,Negative,Critical,0,1,3,Resolved
+CMP0614,CUST0203,2025-11-06,Electronics,Website,I cannot log in to my account. I am very frustrated.,Technical,Negative,High,1,2,3,Open
+CMP0615,CUST0124,2026-03-23,Accessories,Website,My order has not arrived yet. I am very terrible.,Delivery,Negative,Critical,0,1,2,In Progress
+CMP0616,CUST0079,2026-04-01,Beauty,Social Media,The customer service team was unhelpful.,Customer Service,Neutral,Medium,0,2,1,In Progress
+CMP0617,CUST0171,2025-01-09,Electronics,Social Media,I have not received my refund.,Refund,Neutral,High,1,1,7,In Progress
+CMP0618,CUST0249,2026-06-10,Accessories,Chat,I am unable to reset my password. I am very frustrated.,Account,Negative,Critical,0,2,15,Resolved
+CMP0619,CUST0296,2025-11-20,Accessories,Email,The customer service team was unhelpful.,Customer Service,Neutral,Low,0,4,5,Resolved
+CMP0620,CUST0224,2025-01-22,Clothing,Phone,I cannot log in to my account.,Technical,Neutral,High,1,4,12,Open
+CMP0621,CUST0068,2025-10-28,Beauty,Social Media,I cannot log in to my account. I am very frustrated.,Technical,Negative,Medium,1,2,14,Resolved
+CMP0622,CUST0145,2025-03-30,Beauty,Website,I am unable to reset my password. I am very unacceptable.,Account,Negative,High,0,1,3,Open
+CMP0623,CUST0108,2026-07-25,Electronics,Email,My delivery is delayed and there is no update. I am very unacceptable.,Delivery,Negative,Critical,1,1,6,In Progress
+CMP0624,CUST0173,2026-03-17,Electronics,Chat,The product stopped working after two days.,Product Quality,Neutral,High,0,1,4,Open
+CMP0625,CUST0078,2026-06-12,Accessories,Email,I have not received my refund. I am very disappointed.,Refund,Negative,High,0,2,12,Open
+CMP0626,CUST0260,2025-04-18,Clothing,Email,I cannot log in to my account. I am very angry.,Technical,Negative,Critical,0,1,14,Open
+CMP0627,CUST0187,2025-12-09,Clothing,Email,The product arrived damaged. I am very unacceptable.,Product Quality,Negative,High,1,1,14,Open
+CMP0628,CUST0259,2025-06-25,Electronics,Phone,I cannot log in to my account. I am very angry.,Technical,Negative,Medium,1,2,6,Resolved
+CMP0629,CUST0220,2026-02-28,Beauty,Social Media,The customer service team was unhelpful. I am very terrible.,Customer Service,Negative,Medium,1,1,14,Resolved
+CMP0630,CUST0044,2025-12-13,Home,Social Media,I have contacted support several times without a solution. I am very angry.,Customer Service,Negative,Medium,0,1,13,Open
+CMP0631,CUST0267,2025-10-30,Beauty,Social Media,The application keeps crashing. I am very angry.,Technical,Negative,High,0,1,15,Resolved
+CMP0632,CUST0207,2026-04-02,Clothing,Chat,I am unable to reset my password. I am very disappointed.,Account,Negative,Critical,0,1,10,Resolved
+CMP0633,CUST0276,2025-12-09,Beauty,Website,My account was blocked unexpectedly. I am very unacceptable.,Account,Negative,High,1,1,9,Resolved
+CMP0634,CUST0015,2026-07-07,Accessories,Phone,The product arrived damaged. The support team was excellent.,Product Quality,Positive,Medium,1,4,4,In Progress
+CMP0635,CUST0064,2025-02-18,Electronics,Social Media,My account was blocked unexpectedly. I am very angry.,Account,Negative,High,1,2,5,Resolved
+CMP0636,CUST0146,2026-08-10,Clothing,Social Media,I cannot update my account details. I am very terrible.,Account,Negative,High,0,2,9,Resolved
+CMP0637,CUST0076,2026-03-12,Beauty,Email,My order has not arrived yet. I am very frustrated.,Delivery,Negative,Medium,1,1,2,Open
+CMP0638,CUST0136,2026-08-22,Beauty,Social Media,The application keeps crashing. I am very unacceptable.,Technical,Negative,Low,1,2,8,Resolved
+CMP0639,CUST0067,2026-06-10,Accessories,Email,The website is not loading properly. I am very terrible.,Technical,Negative,Low,0,2,12,Open
+CMP0640,CUST0057,2025-05-04,Home,Chat,I cannot log in to my account. The support team was helpful.,Technical,Positive,Critical,1,5,5,Open
+CMP0641,CUST0151,2026-05-13,Electronics,Website,I have not received my refund.,Refund,Neutral,Medium,1,3,3,Resolved
+CMP0642,CUST0002,2025-05-06,Accessories,Phone,The application keeps crashing. I am very disappointed.,Technical,Negative,Critical,0,2,2,Open
+CMP0643,CUST0068,2025-05-22,Accessories,Social Media,I cannot log in to my account. I am very frustrated.,Technical,Negative,Medium,1,2,13,In Progress
+CMP0644,CUST0210,2026-02-01,Clothing,Social Media,My account was blocked unexpectedly.,Account,Neutral,High,0,5,6,Resolved
+CMP0645,CUST0288,2025-05-07,Accessories,Email,My payment was deducted but the order failed. I am very disappointed.,Billing,Negative,High,0,2,4,Resolved
+CMP0646,CUST0062,2026-06-29,Clothing,Email,My refund request is still pending. I am very frustrated.,Refund,Negative,High,1,1,5,Open
+CMP0647,CUST0252,2025-01-24,Home,Social Media,My delivery is delayed and there is no update. I am very frustrated.,Delivery,Negative,Medium,1,1,3,In Progress
+CMP0648,CUST0147,2025-05-28,Clothing,Phone,My payment was deducted but the order failed. I am very disappointed.,Billing,Negative,Low,0,1,13,Open
+CMP0649,CUST0030,2025-11-02,Beauty,Email,The package was delivered to the wrong address. I am very terrible.,Delivery,Negative,Low,1,1,6,Open
+CMP0650,CUST0104,2025-09-03,Accessories,Chat,I cannot log in to my account.,Technical,Neutral,Critical,0,1,4,In Progress
+CMP0651,CUST0034,2026-05-11,Electronics,Social Media,My refund request is still pending. I am very angry.,Refund,Negative,Medium,1,2,11,Open
+CMP0652,CUST0156,2026-08-05,Beauty,Social Media,There is an incorrect amount on my invoice. I am very frustrated.,Billing,Negative,High,0,1,2,Resolved
+CMP0653,CUST0285,2026-04-08,Electronics,Email,I have not received my refund. I am very terrible.,Refund,Negative,Medium,0,2,14,In Progress
+CMP0654,CUST0247,2025-10-07,Accessories,Phone,I have contacted support several times without a solution.,Customer Service,Neutral,Critical,0,1,14,Resolved
+CMP0655,CUST0274,2026-07-31,Electronics,Phone,I cannot log in to my account. I am very terrible.,Technical,Negative,High,1,1,2,In Progress
+CMP0656,CUST0176,2025-09-25,Beauty,Phone,I cannot update my account details. I am very frustrated.,Account,Negative,Critical,1,2,4,Resolved
+CMP0657,CUST0069,2025-01-03,Accessories,Social Media,The item quality is very poor.,Product Quality,Neutral,Critical,1,1,1,Open
+CMP0658,CUST0228,2025-05-07,Home,Social Media,I cannot update my account details. I am very unacceptable.,Account,Negative,High,0,1,14,Resolved
+CMP0659,CUST0237,2026-01-15,Clothing,Social Media,The item quality is very poor.,Product Quality,Neutral,High,0,1,1,Open
+CMP0660,CUST0253,2026-01-07,Electronics,Phone,I cannot update my account details. I am very disappointed.,Account,Negative,Medium,1,1,8,Resolved
+CMP0661,CUST0143,2026-08-06,Accessories,Social Media,I am unable to reset my password.,Account,Neutral,Medium,1,1,3,Resolved
+CMP0662,CUST0034,2025-05-11,Home,Chat,My delivery is delayed and there is no update. I am very frustrated.,Delivery,Negative,High,0,1,14,Open
+CMP0663,CUST0287,2026-04-10,Electronics,Social Media,My refund request is still pending. I am very terrible.,Refund,Negative,High,0,2,11,Resolved
+CMP0664,CUST0266,2026-04-23,Beauty,Phone,I cannot update my account details. I am very disappointed.,Account,Negative,Medium,1,1,9,Open
+CMP0665,CUST0100,2025-12-09,Electronics,Chat,I cannot update my account details. The support team was satisfied.,Account,Positive,High,1,5,13,Open
+CMP0666,CUST0169,2025-11-15,Electronics,Email,I cannot update my account details. I am very unacceptable.,Account,Negative,Critical,0,1,1,In Progress
+CMP0667,CUST0123,2025-12-15,Electronics,Phone,The application keeps crashing. I am very disappointed.,Technical,Negative,High,0,2,9,Open
+CMP0668,CUST0018,2026-01-22,Home,Email,My payment was deducted but the order failed. I am very angry.,Billing,Negative,High,0,1,13,Open
+CMP0669,CUST0287,2025-02-23,Home,Social Media,There is an incorrect amount on my invoice. The support team was excellent.,Billing,Positive,High,0,4,7,Open
+CMP0670,CUST0197,2026-04-21,Beauty,Chat,Please process my refund immediately.,Refund,Neutral,High,0,4,10,Open
+CMP0671,CUST0056,2025-04-16,Electronics,Chat,The product stopped working after two days. I am very angry.,Product Quality,Negative,Medium,1,1,12,Open
+CMP0672,CUST0247,2026-04-01,Clothing,Website,I have not received my refund. I am very terrible.,Refund,Negative,High,1,2,3,Open
+CMP0673,CUST0076,2026-04-26,Home,Chat,I was charged twice for my recent order. I am very unacceptable.,Billing,Negative,High,1,1,6,In Progress
+CMP0674,CUST0101,2025-07-25,Clothing,Email,The product arrived damaged. I am very terrible.,Product Quality,Negative,Low,0,2,6,Open
+CMP0675,CUST0154,2026-03-05,Home,Website,My account was blocked unexpectedly. I am very unacceptable.,Account,Negative,High,1,2,2,In Progress
+CMP0676,CUST0123,2026-05-08,Home,Social Media,Nobody is responding to my support request. I am very angry.,Customer Service,Negative,High,0,1,4,In Progress
+CMP0677,CUST0226,2025-07-19,Accessories,Phone,My order has not arrived yet. I am very angry.,Delivery,Negative,Medium,0,2,1,Open
+CMP0678,CUST0174,2026-07-22,Clothing,Website,My order has not arrived yet.,Delivery,Neutral,Medium,1,2,4,Open
+CMP0679,CUST0174,2025-08-04,Home,Social Media,The package was delivered to the wrong address. I am very angry.,Delivery,Negative,High,0,1,4,In Progress
+CMP0680,CUST0074,2025-05-14,Clothing,Website,The customer service team was unhelpful. I am very frustrated.,Customer Service,Negative,Critical,1,1,9,In Progress
+CMP0681,CUST0275,2025-10-29,Clothing,Phone,My account was blocked unexpectedly. I am very unacceptable.,Account,Negative,Critical,0,1,4,Open
+CMP0682,CUST0241,2025-03-08,Clothing,Chat,My account was blocked unexpectedly. I am very frustrated.,Account,Negative,Critical,1,1,7,Resolved
+CMP0683,CUST0254,2026-05-01,Home,Chat,I have contacted support several times without a solution. I am very frustrated.,Customer Service,Negative,Medium,1,2,7,Resolved
+CMP0684,CUST0203,2025-08-12,Home,Social Media,I have contacted support several times without a solution. I am very terrible.,Customer Service,Negative,Medium,0,1,15,In Progress
+CMP0685,CUST0152,2026-04-01,Accessories,Phone,I have not received my refund. I am very disappointed.,Refund,Negative,Medium,0,1,4,Resolved
+CMP0686,CUST0189,2026-05-25,Home,Phone,There is an incorrect amount on my invoice. I am very disappointed.,Billing,Negative,Medium,1,2,7,Open
+CMP0687,CUST0151,2026-05-29,Accessories,Chat,The package was delivered to the wrong address.,Delivery,Neutral,High,1,1,11,Open
+CMP0688,CUST0171,2025-07-21,Home,Phone,The customer service team was unhelpful. I am very angry.,Customer Service,Negative,Low,1,1,5,Resolved
+CMP0689,CUST0005,2025-11-03,Home,Phone,I have contacted support several times without a solution. I am very terrible.,Customer Service,Negative,High,0,2,13,In Progress
+CMP0690,CUST0117,2025-08-03,Beauty,Website,The website is not loading properly. I am very angry.,Technical,Negative,Medium,0,1,9,Resolved
+CMP0691,CUST0220,2026-03-04,Clothing,Social Media,I have contacted support several times without a solution. I am very unacceptable.,Customer Service,Negative,Medium,0,1,8,Resolved
+CMP0692,CUST0256,2025-12-30,Home,Website,There is an incorrect amount on my invoice.,Billing,Neutral,Critical,1,1,7,In Progress
+CMP0693,CUST0072,2025-06-07,Home,Chat,My account was blocked unexpectedly. I am very frustrated.,Account,Negative,Medium,0,1,11,Resolved
+CMP0694,CUST0097,2026-05-02,Electronics,Phone,My refund request is still pending. I am very unacceptable.,Refund,Negative,Medium,1,2,10,In Progress
+CMP0695,CUST0014,2025-07-11,Clothing,Email,My account was blocked unexpectedly. The support team was good.,Account,Positive,High,0,5,15,In Progress
+CMP0696,CUST0030,2026-01-13,Accessories,Email,The product arrived damaged.,Product Quality,Neutral,High,0,4,3,In Progress
+CMP0697,CUST0200,2025-07-31,Clothing,Website,The customer service team was unhelpful. I am very angry.,Customer Service,Negative,Low,1,1,5,In Progress
+CMP0698,CUST0258,2026-04-15,Home,Website,I have contacted support several times without a solution. I am very terrible.,Customer Service,Negative,High,1,1,1,Open
+CMP0699,CUST0236,2026-04-19,Accessories,Email,The application keeps crashing. I am very frustrated.,Technical,Negative,High,1,2,12,Open
+CMP0700,CUST0213,2025-09-13,Clothing,Chat,The product stopped working after two days. I am very unacceptable.,Product Quality,Negative,Medium,1,1,12,In Progress
+CMP0701,CUST0123,2025-06-11,Home,Chat,I cannot log in to my account. I am very terrible.,Technical,Negative,High,0,1,5,Resolved
+CMP0702,CUST0189,2025-03-20,Electronics,Chat,My payment was deducted but the order failed. I am very terrible.,Billing,Negative,Critical,1,1,13,In Progress
+CMP0703,CUST0014,2025-03-16,Beauty,Social Media,I cannot log in to my account.,Technical,Neutral,Medium,0,4,6,Resolved
+CMP0704,CUST0249,2026-04-18,Electronics,Email,The application keeps crashing. I am very angry.,Technical,Negative,Medium,0,2,9,Resolved
+CMP0705,CUST0010,2025-04-13,Clothing,Phone,My delivery is delayed and there is no update. I am very terrible.,Delivery,Negative,Medium,1,1,2,Resolved
+CMP0706,CUST0079,2026-03-28,Home,Website,My account was blocked unexpectedly.,Account,Neutral,High,0,3,4,Resolved
+CMP0707,CUST0228,2025-02-23,Accessories,Email,My payment was deducted but the order failed. I am very unacceptable.,Billing,Negative,High,0,2,1,In Progress
+CMP0708,CUST0216,2025-01-29,Electronics,Phone,Nobody is responding to my support request. I am very disappointed.,Customer Service,Negative,Critical,0,1,14,Open
+CMP0709,CUST0213,2026-06-09,Electronics,Phone,I am unable to reset my password. The support team was good.,Account,Positive,High,0,4,6,Resolved
+CMP0710,CUST0110,2025-04-19,Home,Phone,I cannot update my account details. I am very frustrated.,Account,Negative,Medium,1,1,3,Open
+CMP0711,CUST0189,2025-02-14,Electronics,Website,The website is not loading properly. I am very unacceptable.,Technical,Negative,Medium,0,2,7,In Progress
+CMP0712,CUST0167,2026-02-02,Clothing,Phone,I have contacted support several times without a solution. I am very angry.,Customer Service,Negative,High,0,1,3,Resolved
+CMP0713,CUST0196,2026-06-08,Clothing,Chat,I have contacted support several times without a solution. I am very unacceptable.,Customer Service,Negative,Low,0,2,10,Resolved
+CMP0714,CUST0031,2025-05-21,Home,Social Media,I was charged twice for my recent order. The support team was good.,Billing,Positive,Medium,1,4,5,Open
+CMP0715,CUST0069,2025-10-12,Home,Email,The package was delivered to the wrong address.,Delivery,Neutral,Low,1,3,9,In Progress
+CMP0716,CUST0106,2026-07-07,Electronics,Website,My account was blocked unexpectedly. I am very terrible.,Account,Negative,High,1,1,13,Resolved
+CMP0717,CUST0227,2025-01-07,Electronics,Social Media,I am unable to reset my password.,Account,Neutral,Critical,1,2,2,Open
+CMP0718,CUST0121,2026-06-04,Electronics,Social Media,My payment was deducted but the order failed. I am very terrible.,Billing,Negative,Low,0,1,12,In Progress
+CMP0719,CUST0296,2026-04-05,Clothing,Phone,The product arrived damaged. I am very terrible.,Product Quality,Negative,Medium,0,2,14,In Progress
+CMP0720,CUST0080,2026-05-09,Electronics,Social Media,There is an incorrect amount on my invoice. I am very terrible.,Billing,Negative,Medium,1,2,7,Open
+CMP0721,CUST0238,2025-11-10,Beauty,Phone,The customer service team was unhelpful. I am very terrible.,Customer Service,Negative,High,0,2,7,Resolved
+CMP0722,CUST0003,2025-01-14,Accessories,Phone,Please process my refund immediately. The support team was helpful.,Refund,Positive,High,0,4,8,In Progress
+CMP0723,CUST0210,2025-02-09,Electronics,Social Media,I cannot log in to my account. I am very disappointed.,Technical,Negative,Medium,1,1,15,Resolved
+CMP0724,CUST0189,2025-03-01,Beauty,Social Media,My order has not arrived yet. I am very disappointed.,Delivery,Negative,High,1,2,12,Open
+CMP0725,CUST0234,2025-05-31,Home,Website,The package was delivered to the wrong address. The support team was resolved.,Delivery,Positive,High,0,5,10,Resolved
+CMP0726,CUST0266,2025-07-13,Beauty,Website,I cannot update my account details. The support team was good.,Account,Positive,High,1,4,14,In Progress
+CMP0727,CUST0211,2025-04-02,Electronics,Chat,The product stopped working after two days. I am very frustrated.,Product Quality,Negative,High,1,2,13,In Progress
+CMP0728,CUST0004,2025-06-22,Beauty,Email,Nobody is responding to my support request.,Customer Service,Neutral,Medium,1,3,2,Open
+CMP0729,CUST0192,2025-07-10,Clothing,Website,I have contacted support several times without a solution. I am very unacceptable.,Customer Service,Negative,High,1,1,8,Open
+CMP0730,CUST0133,2026-02-23,Beauty,Chat,I have not received my refund. I am very terrible.,Refund,Negative,Medium,0,1,2,Resolved
+CMP0731,CUST0176,2025-01-31,Accessories,Website,My order has not arrived yet.,Delivery,Neutral,Medium,1,1,8,In Progress
+CMP0732,CUST0050,2025-08-05,Accessories,Email,I cannot update my account details. The support team was resolved.,Account,Positive,High,0,4,7,Resolved
+CMP0733,CUST0176,2025-11-19,Clothing,Phone,Please process my refund immediately. I am very unacceptable.,Refund,Negative,High,1,2,11,In Progress
+CMP0734,CUST0206,2025-05-23,Electronics,Chat,The website is not loading properly. The support team was resolved.,Technical,Positive,Critical,0,5,2,Resolved
+CMP0735,CUST0097,2025-01-04,Home,Email,The product stopped working after two days. I am very terrible.,Product Quality,Negative,Medium,1,2,11,In Progress
+CMP0736,CUST0205,2025-03-25,Home,Social Media,Nobody is responding to my support request. I am very disappointed.,Customer Service,Negative,High,0,2,15,In Progress
+CMP0737,CUST0066,2026-05-25,Electronics,Phone,I am unable to reset my password. I am very unacceptable.,Account,Negative,Medium,0,1,14,Resolved
+CMP0738,CUST0277,2025-09-04,Clothing,Website,Please process my refund immediately.,Refund,Neutral,Medium,0,4,3,Resolved
+CMP0739,CUST0168,2026-01-28,Home,Website,I cannot update my account details.,Account,Neutral,Critical,0,2,12,In Progress
+CMP0740,CUST0115,2026-08-13,Accessories,Email,My account was blocked unexpectedly. I am very angry.,Account,Negative,High,1,2,11,In Progress
+CMP0741,CUST0133,2025-04-29,Home,Email,The website is not loading properly. I am very unacceptable.,Technical,Negative,High,1,1,2,Open
+CMP0742,CUST0066,2025-11-17,Beauty,Chat,The product stopped working after two days. I am very terrible.,Product Quality,Negative,High,0,2,12,Open
+CMP0743,CUST0065,2026-06-17,Accessories,Chat,The product arrived damaged. I am very terrible.,Product Quality,Negative,High,1,2,4,Open
+CMP0744,CUST0234,2025-05-31,Accessories,Phone,The application keeps crashing. I am very unacceptable.,Technical,Negative,Medium,1,2,3,Resolved
+CMP0745,CUST0111,2026-05-22,Home,Social Media,I am unable to reset my password. The support team was resolved.,Account,Positive,Medium,0,5,1,In Progress
+CMP0746,CUST0092,2026-05-15,Beauty,Phone,My delivery is delayed and there is no update.,Delivery,Neutral,High,0,1,14,Resolved
+CMP0747,CUST0201,2026-02-05,Electronics,Chat,Nobody is responding to my support request. I am very frustrated.,Customer Service,Negative,Medium,1,2,12,In Progress
+CMP0748,CUST0156,2026-04-14,Clothing,Chat,The product stopped working after two days. I am very frustrated.,Product Quality,Negative,Medium,0,1,3,In Progress
+CMP0749,CUST0005,2026-01-06,Accessories,Email,My account was blocked unexpectedly.,Account,Neutral,Low,0,2,11,Open
+CMP0750,CUST0092,2025-02-23,Electronics,Chat,I cannot log in to my account. I am very terrible.,Technical,Negative,Critical,0,2,11,In Progress
+CMP0751,CUST0251,2025-11-06,Accessories,Website,Please process my refund immediately. I am very unacceptable.,Refund,Negative,Medium,0,2,11,Resolved
+CMP0752,CUST0189,2025-01-12,Electronics,Email,The website is not loading properly. I am very angry.,Technical,Negative,High,1,2,2,Open
+CMP0753,CUST0093,2026-01-29,Beauty,Social Media,The website is not loading properly. I am very frustrated.,Technical,Negative,Medium,1,1,5,Resolved
+CMP0754,CUST0033,2026-06-16,Accessories,Chat,My order has not arrived yet. I am very frustrated.,Delivery,Negative,Medium,0,2,12,Resolved
+CMP0755,CUST0161,2025-05-06,Electronics,Website,I was charged twice for my recent order. I am very angry.,Billing,Negative,Medium,0,2,10,Open
+CMP0756,CUST0260,2025-11-02,Home,Chat,I cannot update my account details. The support team was resolved.,Account,Positive,Critical,0,4,3,In Progress
+CMP0757,CUST0228,2025-05-24,Accessories,Social Media,I cannot update my account details.,Account,Neutral,Low,1,5,12,In Progress
+CMP0758,CUST0019,2025-07-12,Clothing,Phone,Please process my refund immediately. I am very frustrated.,Refund,Negative,Medium,0,1,14,Open
+CMP0759,CUST0039,2026-07-18,Home,Phone,My delivery is delayed and there is no update. I am very frustrated.,Delivery,Negative,Medium,0,2,7,Resolved
+CMP0760,CUST0037,2025-10-03,Clothing,Phone,The package was delivered to the wrong address. I am very disappointed.,Delivery,Negative,High,0,1,10,Resolved
+CMP0761,CUST0014,2025-09-11,Electronics,Phone,I am unable to reset my password. I am very unacceptable.,Account,Negative,High,1,2,2,Resolved
+CMP0762,CUST0140,2025-05-30,Clothing,Phone,My payment was deducted but the order failed. I am very angry.,Billing,Negative,Medium,0,2,1,Open
+CMP0763,CUST0251,2025-04-08,Accessories,Phone,The application keeps crashing. I am very angry.,Technical,Negative,High,0,2,12,Resolved
+CMP0764,CUST0200,2025-07-05,Home,Chat,The customer service team was unhelpful. I am very frustrated.,Customer Service,Negative,Low,0,2,9,Resolved
+CMP0765,CUST0194,2026-08-05,Home,Email,The customer service team was unhelpful. I am very terrible.,Customer Service,Negative,Medium,0,1,15,Resolved
+CMP0766,CUST0225,2025-12-29,Beauty,Chat,My account was blocked unexpectedly. I am very terrible.,Account,Negative,High,1,1,5,In Progress
+CMP0767,CUST0161,2025-04-03,Electronics,Email,The website is not loading properly. I am very terrible.,Technical,Negative,Medium,0,2,12,Open
+CMP0768,CUST0261,2025-05-20,Beauty,Social Media,I was charged twice for my recent order. I am very angry.,Billing,Negative,High,1,2,9,Resolved
+CMP0769,CUST0274,2025-12-20,Clothing,Chat,I am unable to reset my password. I am very unacceptable.,Account,Negative,Low,0,2,11,Resolved
+CMP0770,CUST0188,2025-05-17,Accessories,Phone,My payment was deducted but the order failed. I am very terrible.,Billing,Negative,High,0,1,1,In Progress
+CMP0771,CUST0277,2025-05-01,Home,Phone,I cannot log in to my account.,Technical,Neutral,Critical,1,2,8,In Progress
+CMP0772,CUST0238,2026-05-15,Electronics,Phone,The product arrived damaged. The support team was excellent.,Product Quality,Positive,Medium,1,4,1,Resolved
+CMP0773,CUST0206,2025-12-30,Electronics,Email,I cannot log in to my account.,Technical,Neutral,Low,1,2,7,In Progress
+CMP0774,CUST0129,2025-08-20,Beauty,Social Media,My order has not arrived yet. I am very terrible.,Delivery,Negative,Medium,1,1,6,In Progress
+CMP0775,CUST0083,2025-05-24,Home,Social Media,The item quality is very poor. I am very frustrated.,Product Quality,Negative,High,0,2,1,In Progress
+CMP0776,CUST0203,2026-03-08,Home,Email,I have contacted support several times without a solution.,Customer Service,Neutral,Medium,0,2,3,Resolved
+CMP0777,CUST0066,2025-11-29,Beauty,Chat,The package was delivered to the wrong address. I am very disappointed.,Delivery,Negative,Low,1,2,12,Resolved
+CMP0778,CUST0080,2025-12-19,Accessories,Email,The customer service team was unhelpful.,Customer Service,Neutral,Critical,0,2,13,Resolved
+CMP0779,CUST0149,2025-10-16,Beauty,Email,My order has not arrived yet. I am very disappointed.,Delivery,Negative,Medium,0,2,13,In Progress
+CMP0780,CUST0059,2025-09-27,Clothing,Social Media,My delivery is delayed and there is no update.,Delivery,Neutral,High,0,3,4,In Progress
+CMP0781,CUST0118,2025-05-04,Clothing,Social Media,I cannot update my account details. I am very frustrated.,Account,Negative,High,0,1,1,In Progress
+CMP0782,CUST0269,2025-11-10,Clothing,Website,My order has not arrived yet. I am very frustrated.,Delivery,Negative,Medium,0,2,6,In Progress
+CMP0783,CUST0180,2026-03-05,Clothing,Phone,The application keeps crashing. I am very angry.,Technical,Negative,Medium,1,2,15,Open
+CMP0784,CUST0221,2025-07-09,Home,Social Media,My order has not arrived yet. The support team was resolved.,Delivery,Positive,Medium,1,4,6,In Progress
+CMP0785,CUST0186,2026-06-26,Accessories,Phone,The product arrived damaged. The support team was good.,Product Quality,Positive,High,0,5,4,Resolved
+CMP0786,CUST0022,2026-08-24,Clothing,Website,The product arrived damaged. I am very angry.,Product Quality,Negative,Critical,0,1,12,In Progress
+CMP0787,CUST0023,2025-05-11,Clothing,Social Media,I was charged twice for my recent order. I am very frustrated.,Billing,Negative,Medium,1,1,9,Resolved
+CMP0788,CUST0248,2026-03-06,Accessories,Chat,The product stopped working after two days. I am very disappointed.,Product Quality,Negative,Medium,0,1,13,Open
+CMP0789,CUST0290,2025-03-04,Clothing,Social Media,My delivery is delayed and there is no update.,Delivery,Neutral,Critical,1,1,8,Resolved
+CMP0790,CUST0206,2025-10-06,Clothing,Website,My refund request is still pending. I am very terrible.,Refund,Negative,Medium,1,2,1,Open
+CMP0791,CUST0156,2025-08-14,Home,Phone,I have not received my refund. I am very angry.,Refund,Negative,Critical,1,2,9,Open
+CMP0792,CUST0139,2025-02-22,Clothing,Website,My order has not arrived yet. The support team was helpful.,Delivery,Positive,Medium,0,4,9,Open
+CMP0793,CUST0069,2026-02-23,Accessories,Phone,My payment was deducted but the order failed. I am very frustrated.,Billing,Negative,Critical,1,2,6,Open
+CMP0794,CUST0009,2026-07-05,Accessories,Email,I cannot update my account details. I am very terrible.,Account,Negative,High,1,2,12,Resolved
+CMP0795,CUST0167,2025-10-03,Clothing,Chat,My account was blocked unexpectedly. I am very disappointed.,Account,Negative,Critical,0,1,11,In Progress
+CMP0796,CUST0246,2025-04-06,Beauty,Website,The package was delivered to the wrong address.,Delivery,Neutral,High,1,2,8,Open
+CMP0797,CUST0011,2025-11-14,Clothing,Website,Nobody is responding to my support request.,Customer Service,Neutral,Medium,0,3,14,In Progress
+CMP0798,CUST0233,2026-02-17,Electronics,Chat,I am unable to reset my password.,Account,Neutral,Low,1,2,3,Resolved
+CMP0799,CUST0068,2025-09-12,Electronics,Phone,Nobody is responding to my support request. I am very unacceptable.,Customer Service,Negative,Medium,0,1,3,Resolved
+CMP0800,CUST0044,2025-07-27,Clothing,Social Media,I have not received my refund. I am very angry.,Refund,Negative,Critical,0,2,13,Resolved
+CMP0801,CUST0279,2025-05-07,Electronics,Email,The application keeps crashing. I am very unacceptable.,Technical,Negative,Medium,0,2,2,Resolved
+CMP0802,CUST0219,2026-01-30,Clothing,Phone,The product arrived damaged. I am very unacceptable.,Product Quality,Negative,Low,0,1,11,In Progress
+CMP0803,CUST0145,2026-01-01,Electronics,Chat,My delivery is delayed and there is no update. I am very angry.,Delivery,Negative,Medium,0,1,6,Open
+CMP0804,CUST0093,2026-03-12,Clothing,Phone,The product arrived damaged. I am very frustrated.,Product Quality,Negative,Medium,1,2,10,In Progress
+CMP0805,CUST0040,2025-01-03,Clothing,Website,The product arrived damaged.,Product Quality,Neutral,Medium,1,3,6,Open
+CMP0806,CUST0143,2025-05-29,Electronics,Phone,I cannot log in to my account. I am very unacceptable.,Technical,Negative,High,0,2,3,Open
+CMP0807,CUST0071,2025-09-09,Beauty,Social Media,The customer service team was unhelpful. I am very unacceptable.,Customer Service,Negative,Medium,1,2,9,In Progress
+CMP0808,CUST0270,2026-08-15,Clothing,Email,My refund request is still pending. I am very frustrated.,Refund,Negative,High,1,2,4,In Progress
+CMP0809,CUST0031,2025-12-24,Home,Website,I was charged twice for my recent order. I am very angry.,Billing,Negative,Medium,1,1,5,In Progress
+CMP0810,CUST0061,2025-05-27,Beauty,Email,My delivery is delayed and there is no update. I am very unacceptable.,Delivery,Negative,Medium,0,1,12,In Progress
+CMP0811,CUST0188,2025-05-25,Electronics,Website,The product arrived damaged. I am very frustrated.,Product Quality,Negative,Low,0,1,2,Open
+CMP0812,CUST0154,2026-04-27,Beauty,Phone,Please process my refund immediately.,Refund,Neutral,Medium,0,5,8,Resolved
+CMP0813,CUST0089,2026-05-31,Clothing,Email,I cannot update my account details.,Account,Neutral,Medium,0,5,7,In Progress
+CMP0814,CUST0081,2025-10-06,Electronics,Chat,My account was blocked unexpectedly. I am very disappointed.,Account,Negative,Critical,1,2,7,Open
+CMP0815,CUST0240,2026-05-04,Home,Social Media,I cannot update my account details. I am very angry.,Account,Negative,Medium,0,1,14,In Progress
+CMP0816,CUST0186,2025-12-10,Electronics,Website,My order has not arrived yet. I am very unacceptable.,Delivery,Negative,Medium,0,1,5,Open
+CMP0817,CUST0017,2025-09-04,Home,Email,I have not received my refund. The support team was excellent.,Refund,Positive,Low,1,4,10,Resolved
+CMP0818,CUST0005,2026-01-01,Home,Social Media,My payment was deducted but the order failed. I am very unacceptable.,Billing,Negative,Low,1,2,9,Open
+CMP0819,CUST0258,2025-04-14,Accessories,Website,The item quality is very poor. I am very terrible.,Product Quality,Negative,High,0,2,1,Resolved
+CMP0820,CUST0048,2025-08-26,Clothing,Website,The customer service team was unhelpful. I am very angry.,Customer Service,Negative,Medium,0,1,13,Resolved
+CMP0821,CUST0174,2025-10-25,Home,Chat,My delivery is delayed and there is no update. I am very frustrated.,Delivery,Negative,High,1,1,14,In Progress
+CMP0822,CUST0050,2025-01-16,Clothing,Phone,My payment was deducted but the order failed. I am very unacceptable.,Billing,Negative,Medium,0,2,9,Open
+CMP0823,CUST0296,2026-01-08,Home,Email,The application keeps crashing. I am very terrible.,Technical,Negative,Critical,0,2,2,Open
+CMP0824,CUST0072,2025-05-07,Accessories,Social Media,My account was blocked unexpectedly.,Account,Neutral,Medium,1,4,1,In Progress
+CMP0825,CUST0263,2025-11-18,Home,Email,The customer service team was unhelpful. I am very frustrated.,Customer Service,Negative,Critical,0,2,11,In Progress
+CMP0826,CUST0030,2025-09-08,Accessories,Email,Please process my refund immediately.,Refund,Neutral,Critical,0,5,3,Open
+CMP0827,CUST0199,2026-04-19,Electronics,Phone,The item quality is very poor.,Product Quality,Neutral,Medium,0,2,8,In Progress
+CMP0828,CUST0222,2025-07-24,Beauty,Phone,I am unable to reset my password. I am very unacceptable.,Account,Negative,Low,0,2,2,In Progress
+CMP0829,CUST0241,2025-05-30,Clothing,Phone,The product stopped working after two days. I am very unacceptable.,Product Quality,Negative,Low,1,1,10,Open
+CMP0830,CUST0109,2025-01-24,Beauty,Phone,Please process my refund immediately. The support team was resolved.,Refund,Positive,High,1,4,5,Resolved
+CMP0831,CUST0232,2026-03-06,Accessories,Website,My order has not arrived yet.,Delivery,Neutral,Medium,0,3,11,In Progress
+CMP0832,CUST0179,2026-03-06,Beauty,Social Media,My order has not arrived yet. The support team was satisfied.,Delivery,Positive,Medium,1,4,9,Resolved
+CMP0833,CUST0040,2026-08-16,Accessories,Website,Nobody is responding to my support request. I am very unacceptable.,Customer Service,Negative,Medium,1,1,6,Resolved
+CMP0834,CUST0163,2025-04-27,Beauty,Phone,I have contacted support several times without a solution. I am very disappointed.,Customer Service,Negative,Low,1,2,9,Resolved
+CMP0835,CUST0097,2026-03-07,Accessories,Website,There is an incorrect amount on my invoice. I am very terrible.,Billing,Negative,High,0,1,10,In Progress
+CMP0836,CUST0187,2025-01-17,Home,Phone,The package was delivered to the wrong address.,Delivery,Neutral,Medium,0,3,9,Open
+CMP0837,CUST0268,2025-12-10,Electronics,Website,My account was blocked unexpectedly. I am very unacceptable.,Account,Negative,Medium,1,2,8,In Progress
+CMP0838,CUST0146,2025-04-12,Electronics,Email,The product arrived damaged. I am very terrible.,Product Quality,Negative,High,1,2,2,Resolved
+CMP0839,CUST0149,2026-03-07,Clothing,Website,My payment was deducted but the order failed. I am very angry.,Billing,Negative,Medium,0,1,13,In Progress
+CMP0840,CUST0238,2026-02-27,Beauty,Email,Please process my refund immediately.,Refund,Neutral,Critical,0,3,6,Open
+CMP0841,CUST0124,2025-01-05,Beauty,Email,Please process my refund immediately.,Refund,Neutral,High,1,4,1,Open
+CMP0842,CUST0293,2026-03-17,Clothing,Chat,The package was delivered to the wrong address. I am very frustrated.,Delivery,Negative,High,1,1,7,Open
+CMP0843,CUST0089,2026-02-17,Home,Chat,My refund request is still pending. I am very angry.,Refund,Negative,High,1,2,3,In Progress
+CMP0844,CUST0166,2025-07-28,Electronics,Email,My order has not arrived yet. I am very terrible.,Delivery,Negative,High,1,1,1,In Progress
+CMP0845,CUST0013,2025-05-14,Beauty,Phone,My payment was deducted but the order failed. I am very terrible.,Billing,Negative,Low,0,2,3,Open
+CMP0846,CUST0134,2025-02-22,Home,Email,I cannot update my account details.,Account,Neutral,High,0,4,15,Open
+CMP0847,CUST0055,2025-05-26,Home,Phone,I cannot update my account details. I am very frustrated.,Account,Negative,Critical,0,1,15,Open
+CMP0848,CUST0252,2025-01-23,Beauty,Email,I was charged twice for my recent order. I am very disappointed.,Billing,Negative,Critical,0,1,8,Resolved
+CMP0849,CUST0153,2025-01-11,Clothing,Chat,I was charged twice for my recent order. I am very unacceptable.,Billing,Negative,Critical,1,1,11,Resolved
+CMP0850,CUST0280,2025-01-06,Clothing,Chat,Nobody is responding to my support request.,Customer Service,Neutral,Medium,1,4,12,In Progress
+CMP0851,CUST0059,2025-08-11,Electronics,Phone,I was charged twice for my recent order. I am very frustrated.,Billing,Negative,Low,0,2,3,Open
+CMP0852,CUST0179,2026-07-19,Home,Social Media,My payment was deducted but the order failed. I am very terrible.,Billing,Negative,Medium,1,1,12,In Progress
+CMP0853,CUST0053,2026-08-21,Accessories,Phone,The website is not loading properly. I am very terrible.,Technical,Negative,Medium,0,2,3,Open
+CMP0854,CUST0197,2026-03-16,Clothing,Chat,My account was blocked unexpectedly. I am very unacceptable.,Account,Negative,Medium,1,1,6,In Progress
+CMP0855,CUST0151,2026-06-28,Home,Social Media,I cannot update my account details. I am very angry.,Account,Negative,Critical,1,2,1,Open
+CMP0856,CUST0191,2025-05-29,Home,Email,The package was delivered to the wrong address. I am very terrible.,Delivery,Negative,Medium,0,2,1,In Progress
+CMP0857,CUST0198,2025-10-18,Accessories,Website,I cannot update my account details. I am very terrible.,Account,Negative,Medium,1,1,9,Open
+CMP0858,CUST0216,2026-03-22,Home,Phone,My payment was deducted but the order failed.,Billing,Neutral,High,0,5,4,Open
+CMP0859,CUST0168,2026-01-28,Clothing,Chat,There is an incorrect amount on my invoice. I am very disappointed.,Billing,Negative,Medium,0,1,1,In Progress
+CMP0860,CUST0207,2025-02-07,Accessories,Chat,My payment was deducted but the order failed. I am very frustrated.,Billing,Negative,Critical,1,1,1,In Progress
+CMP0861,CUST0163,2025-12-21,Beauty,Email,I cannot update my account details. The support team was good.,Account,Positive,High,1,5,9,In Progress
+CMP0862,CUST0192,2025-04-16,Electronics,Website,The website is not loading properly. The support team was resolved.,Technical,Positive,High,1,4,1,Open
+CMP0863,CUST0276,2025-01-06,Electronics,Phone,My order has not arrived yet. I am very unacceptable.,Delivery,Negative,Medium,0,2,15,Open
+CMP0864,CUST0071,2026-08-21,Beauty,Email,I was charged twice for my recent order. I am very angry.,Billing,Negative,Medium,1,1,3,In Progress
+CMP0865,CUST0296,2026-05-05,Beauty,Phone,Nobody is responding to my support request. I am very unacceptable.,Customer Service,Negative,High,0,1,6,Resolved
+CMP0866,CUST0106,2025-03-21,Electronics,Social Media,The application keeps crashing. The support team was resolved.,Technical,Positive,High,1,4,1,Open
+CMP0867,CUST0054,2025-12-15,Clothing,Chat,My payment was deducted but the order failed.,Billing,Neutral,High,0,4,13,Resolved
+CMP0868,CUST0067,2025-08-13,Home,Social Media,Please process my refund immediately. I am very disappointed.,Refund,Negative,High,0,1,8,Resolved
+CMP0869,CUST0296,2025-04-15,Clothing,Social Media,I have not received my refund. I am very terrible.,Refund,Negative,Low,1,2,15,Open
+CMP0870,CUST0015,2026-05-03,Accessories,Social Media,I cannot update my account details.,Account,Neutral,Critical,0,3,6,In Progress
+CMP0871,CUST0261,2025-12-08,Electronics,Social Media,My payment was deducted but the order failed. The support team was satisfied.,Billing,Positive,Medium,1,5,5,In Progress
+CMP0872,CUST0142,2026-06-27,Accessories,Social Media,I was charged twice for my recent order. I am very unacceptable.,Billing,Negative,Medium,0,1,9,In Progress
+CMP0873,CUST0019,2026-08-13,Home,Website,My payment was deducted but the order failed. The support team was helpful.,Billing,Positive,Critical,0,4,2,Resolved
+CMP0874,CUST0202,2025-04-14,Clothing,Phone,There is an incorrect amount on my invoice.,Billing,Neutral,High,1,4,8,Open
+CMP0875,CUST0095,2026-05-31,Accessories,Social Media,My order has not arrived yet. I am very disappointed.,Delivery,Negative,High,1,1,12,In Progress
+CMP0876,CUST0096,2025-12-07,Beauty,Website,I have contacted support several times without a solution.,Customer Service,Neutral,Medium,0,2,1,Resolved
+CMP0877,CUST0181,2026-05-01,Accessories,Email,I cannot log in to my account. I am very terrible.,Technical,Negative,Critical,0,1,8,Open
+CMP0878,CUST0076,2025-04-07,Electronics,Phone,The application keeps crashing. The support team was good.,Technical,Positive,High,1,4,13,Resolved
+CMP0879,CUST0187,2026-04-15,Electronics,Phone,The item quality is very poor. I am very disappointed.,Product Quality,Negative,Critical,1,2,5,Resolved
+CMP0880,CUST0076,2026-02-25,Clothing,Website,The product stopped working after two days. I am very frustrated.,Product Quality,Negative,Medium,1,1,6,In Progress
+CMP0881,CUST0056,2025-10-08,Accessories,Social Media,I was charged twice for my recent order. I am very unacceptable.,Billing,Negative,Medium,0,2,15,Resolved
+CMP0882,CUST0142,2025-11-13,Clothing,Email,The package was delivered to the wrong address. I am very disappointed.,Delivery,Negative,Critical,1,2,10,Resolved
+CMP0883,CUST0148,2025-04-23,Electronics,Social Media,My account was blocked unexpectedly. I am very angry.,Account,Negative,Medium,1,2,15,Resolved
+CMP0884,CUST0148,2025-03-08,Home,Email,The package was delivered to the wrong address. I am very frustrated.,Delivery,Negative,Critical,0,2,8,Open
+CMP0885,CUST0181,2025-01-01,Electronics,Phone,The package was delivered to the wrong address. I am very angry.,Delivery,Negative,Low,1,2,3,In Progress
+CMP0886,CUST0101,2026-03-19,Accessories,Email,The product stopped working after two days. I am very frustrated.,Product Quality,Negative,Medium,0,1,5,Open
+CMP0887,CUST0051,2025-09-25,Home,Chat,There is an incorrect amount on my invoice. I am very terrible.,Billing,Negative,High,1,2,5,Open
+CMP0888,CUST0070,2026-03-03,Accessories,Website,Please process my refund immediately. I am very disappointed.,Refund,Negative,High,0,2,5,In Progress
+CMP0889,CUST0071,2026-06-24,Beauty,Phone,There is an incorrect amount on my invoice. I am very unacceptable.,Billing,Negative,High,1,1,9,Resolved
+CMP0890,CUST0287,2025-01-28,Beauty,Email,My account was blocked unexpectedly. I am very unacceptable.,Account,Negative,Medium,1,1,13,Open
+CMP0891,CUST0028,2026-02-07,Clothing,Social Media,Please process my refund immediately. I am very frustrated.,Refund,Negative,High,0,2,11,Open
+CMP0892,CUST0050,2025-10-25,Accessories,Social Media,The website is not loading properly. I am very angry.,Technical,Negative,Low,1,2,12,In Progress
+CMP0893,CUST0265,2025-05-28,Accessories,Social Media,Nobody is responding to my support request.,Customer Service,Neutral,High,0,2,3,Open
+CMP0894,CUST0059,2025-03-10,Electronics,Website,I am unable to reset my password. I am very disappointed.,Account,Negative,High,0,1,10,Open
+CMP0895,CUST0228,2026-02-05,Electronics,Email,I have not received my refund.,Refund,Neutral,Low,0,5,5,In Progress
+CMP0896,CUST0222,2025-05-30,Electronics,Website,The application keeps crashing. I am very frustrated.,Technical,Negative,Medium,1,1,3,Resolved
+CMP0897,CUST0246,2025-10-24,Home,Email,I cannot update my account details.,Account,Neutral,High,0,4,10,In Progress
+CMP0898,CUST0214,2026-03-12,Clothing,Email,The product stopped working after two days.,Product Quality,Neutral,Medium,0,4,5,In Progress
+CMP0899,CUST0072,2026-04-25,Beauty,Phone,My payment was deducted but the order failed. I am very frustrated.,Billing,Negative,Medium,1,2,1,Open
+CMP0900,CUST0090,2025-06-05,Home,Chat,The product stopped working after two days. I am very frustrated.,Product Quality,Negative,Medium,1,1,6,In Progress
+CMP0901,CUST0035,2026-05-11,Beauty,Social Media,I cannot update my account details.,Account,Neutral,High,1,4,10,Resolved
+CMP0902,CUST0298,2025-12-23,Accessories,Chat,My delivery is delayed and there is no update. I am very frustrated.,Delivery,Negative,High,1,2,14,In Progress
+CMP0903,CUST0166,2025-08-26,Clothing,Email,I was charged twice for my recent order. The support team was helpful.,Billing,Positive,Medium,0,5,15,Open
+CMP0904,CUST0059,2025-02-08,Electronics,Social Media,My account was blocked unexpectedly. I am very unacceptable.,Account,Negative,Critical,0,2,13,In Progress
+CMP0905,CUST0294,2026-07-24,Clothing,Website,My refund request is still pending. I am very terrible.,Refund,Negative,Medium,1,1,5,In Progress
+CMP0906,CUST0271,2025-07-16,Electronics,Chat,The website is not loading properly.,Technical,Neutral,Medium,0,4,1,Resolved
+CMP0907,CUST0209,2026-08-05,Accessories,Email,I cannot update my account details.,Account,Neutral,High,0,3,6,Open
+CMP0908,CUST0257,2025-12-27,Home,Chat,I am unable to reset my password. I am very frustrated.,Account,Negative,Medium,0,2,15,Resolved
+CMP0909,CUST0066,2026-06-14,Home,Email,Nobody is responding to my support request. I am very unacceptable.,Customer Service,Negative,Medium,1,1,2,In Progress
+CMP0910,CUST0184,2025-03-11,Clothing,Phone,My order has not arrived yet. I am very disappointed.,Delivery,Negative,Low,1,2,2,Resolved
+CMP0911,CUST0280,2025-04-24,Accessories,Social Media,I have not received my refund. I am very frustrated.,Refund,Negative,High,1,1,15,In Progress
+CMP0912,CUST0105,2026-07-15,Home,Email,I cannot update my account details. The support team was satisfied.,Account,Positive,Medium,1,4,4,In Progress
+CMP0913,CUST0283,2026-05-06,Clothing,Phone,My payment was deducted but the order failed. I am very angry.,Billing,Negative,Medium,0,1,12,Open
+CMP0914,CUST0117,2025-01-22,Electronics,Email,I was charged twice for my recent order. I am very terrible.,Billing,Negative,High,1,2,13,Open
+CMP0915,CUST0065,2026-03-17,Beauty,Chat,My refund request is still pending. I am very angry.,Refund,Negative,High,0,2,3,Open
+CMP0916,CUST0122,2025-08-26,Electronics,Chat,The application keeps crashing. I am very disappointed.,Technical,Negative,Medium,1,1,1,Open
+CMP0917,CUST0040,2025-02-28,Clothing,Social Media,The website is not loading properly. I am very frustrated.,Technical,Negative,High,0,1,3,In Progress
+CMP0918,CUST0246,2025-05-06,Electronics,Email,There is an incorrect amount on my invoice. I am very terrible.,Billing,Negative,Critical,0,2,5,Resolved
+CMP0919,CUST0188,2026-07-19,Home,Website,The package was delivered to the wrong address. I am very disappointed.,Delivery,Negative,Critical,0,2,9,In Progress
+CMP0920,CUST0144,2025-03-22,Clothing,Website,The product stopped working after two days. I am very angry.,Product Quality,Negative,Low,1,2,14,Resolved
+CMP0921,CUST0226,2026-04-10,Electronics,Email,The package was delivered to the wrong address. I am very terrible.,Delivery,Negative,Low,0,1,8,Open
+CMP0922,CUST0197,2026-05-23,Electronics,Social Media,The item quality is very poor. I am very disappointed.,Product Quality,Negative,High,0,2,7,In Progress
+CMP0923,CUST0027,2025-11-09,Electronics,Chat,I was charged twice for my recent order.,Billing,Neutral,Medium,1,5,13,In Progress
+CMP0924,CUST0015,2025-12-16,Accessories,Social Media,My payment was deducted but the order failed. I am very disappointed.,Billing,Negative,Critical,1,1,14,In Progress
+CMP0925,CUST0218,2026-08-10,Accessories,Chat,I have contacted support several times without a solution. I am very angry.,Customer Service,Negative,High,1,2,5,Open
+CMP0926,CUST0044,2025-09-13,Accessories,Phone,I cannot log in to my account. I am very terrible.,Technical,Negative,Low,0,2,6,Resolved
+CMP0927,CUST0064,2025-11-11,Accessories,Phone,The application keeps crashing. I am very disappointed.,Technical,Negative,Medium,1,1,14,In Progress
+CMP0928,CUST0246,2026-07-24,Clothing,Social Media,Nobody is responding to my support request. I am very angry.,Customer Service,Negative,Medium,1,2,1,Resolved
+CMP0929,CUST0133,2025-10-10,Home,Social Media,There is an incorrect amount on my invoice. I am very frustrated.,Billing,Negative,Medium,0,1,3,Open
+CMP0930,CUST0059,2025-02-09,Clothing,Chat,I cannot update my account details.,Account,Neutral,High,0,2,14,In Progress
+CMP0931,CUST0181,2026-07-08,Electronics,Chat,Please process my refund immediately. The support team was helpful.,Refund,Positive,Low,1,4,4,In Progress
+CMP0932,CUST0293,2026-01-16,Beauty,Email,I was charged twice for my recent order. I am very angry.,Billing,Negative,High,0,2,11,In Progress
+CMP0933,CUST0241,2025-10-29,Accessories,Email,The product arrived damaged. The support team was excellent.,Product Quality,Positive,High,1,5,3,In Progress
+CMP0934,CUST0111,2026-01-23,Accessories,Email,There is an incorrect amount on my invoice. I am very frustrated.,Billing,Negative,Low,0,2,11,Resolved
+CMP0935,CUST0276,2025-05-05,Accessories,Email,The package was delivered to the wrong address. I am very angry.,Delivery,Negative,Critical,0,2,10,In Progress
+CMP0936,CUST0125,2026-01-06,Clothing,Social Media,I am unable to reset my password. I am very disappointed.,Account,Negative,Medium,1,2,6,Resolved
+CMP0937,CUST0041,2025-12-27,Accessories,Chat,My payment was deducted but the order failed.,Billing,Neutral,High,1,3,2,In Progress
+CMP0938,CUST0276,2025-09-08,Beauty,Chat,My account was blocked unexpectedly. I am very unacceptable.,Account,Negative,High,0,1,11,Open
+CMP0939,CUST0259,2025-06-01,Accessories,Social Media,Please process my refund immediately. I am very disappointed.,Refund,Negative,Medium,0,2,11,Open
+CMP0940,CUST0018,2026-03-18,Electronics,Website,The package was delivered to the wrong address. The support team was good.,Delivery,Positive,Medium,1,4,2,Open
+CMP0941,CUST0151,2025-05-02,Home,Phone,My refund request is still pending. I am very unacceptable.,Refund,Negative,Medium,1,1,10,Resolved
+CMP0942,CUST0231,2026-03-23,Home,Social Media,I have not received my refund. I am very angry.,Refund,Negative,Low,1,2,12,Open
+CMP0943,CUST0190,2026-04-10,Beauty,Phone,I cannot update my account details. I am very frustrated.,Account,Negative,Critical,0,1,8,Open
+CMP0944,CUST0289,2026-06-15,Accessories,Chat,My refund request is still pending. I am very angry.,Refund,Negative,Medium,1,1,9,In Progress
+CMP0945,CUST0266,2025-10-12,Accessories,Chat,The item quality is very poor. I am very terrible.,Product Quality,Negative,Critical,0,2,6,Open
+CMP0946,CUST0115,2025-06-23,Home,Phone,The item quality is very poor.,Product Quality,Neutral,Medium,1,4,10,Open
+CMP0947,CUST0021,2026-07-07,Accessories,Website,My delivery is delayed and there is no update.,Delivery,Neutral,Low,0,1,1,In Progress
+CMP0948,CUST0233,2025-10-30,Electronics,Email,Nobody is responding to my support request. I am very disappointed.,Customer Service,Negative,Critical,1,1,8,In Progress
+CMP0949,CUST0114,2025-03-18,Home,Website,I cannot log in to my account. The support team was helpful.,Technical,Positive,Critical,0,4,9,In Progress
+CMP0950,CUST0222,2025-04-13,Accessories,Phone,The item quality is very poor. I am very frustrated.,Product Quality,Negative,High,0,1,4,Resolved
+CMP0951,CUST0136,2026-04-27,Clothing,Social Media,I am unable to reset my password. The support team was good.,Account,Positive,Medium,1,4,14,Open
+CMP0952,CUST0110,2025-01-04,Beauty,Email,My account was blocked unexpectedly.,Account,Neutral,Medium,0,5,8,Resolved
+CMP0953,CUST0299,2025-08-29,Home,Social Media,I have not received my refund. I am very angry.,Refund,Negative,Medium,1,2,9,Resolved
+CMP0954,CUST0279,2026-05-08,Home,Email,The package was delivered to the wrong address. I am very disappointed.,Delivery,Negative,High,1,2,4,Open
+CMP0955,CUST0238,2025-11-23,Electronics,Phone,The customer service team was unhelpful. I am very unacceptable.,Customer Service,Negative,Medium,1,1,12,In Progress
+CMP0956,CUST0121,2025-01-30,Home,Phone,I cannot update my account details. I am very unacceptable.,Account,Negative,High,1,2,9,Open
+CMP0957,CUST0227,2026-03-12,Beauty,Phone,The customer service team was unhelpful. The support team was resolved.,Customer Service,Positive,Medium,1,5,15,Open
+CMP0958,CUST0210,2025-08-15,Accessories,Website,The item quality is very poor. I am very disappointed.,Product Quality,Negative,High,0,2,9,Open
+CMP0959,CUST0277,2025-01-21,Electronics,Social Media,I have contacted support several times without a solution.,Customer Service,Neutral,Critical,1,2,2,Resolved
+CMP0960,CUST0186,2026-07-03,Clothing,Website,The item quality is very poor. I am very frustrated.,Product Quality,Negative,Low,0,1,14,Resolved
+CMP0961,CUST0212,2025-08-09,Accessories,Website,The website is not loading properly.,Technical,Neutral,High,1,3,1,Open
+CMP0962,CUST0081,2025-10-17,Home,Email,Nobody is responding to my support request. I am very frustrated.,Customer Service,Negative,Low,1,1,4,Resolved
+CMP0963,CUST0206,2025-05-15,Home,Email,I have contacted support several times without a solution.,Customer Service,Neutral,Medium,0,4,2,Open
+CMP0964,CUST0100,2025-11-16,Home,Social Media,My refund request is still pending. I am very unacceptable.,Refund,Negative,Low,0,2,9,Resolved
+CMP0965,CUST0242,2026-01-21,Home,Social Media,There is an incorrect amount on my invoice.,Billing,Neutral,Medium,1,5,2,Open
+CMP0966,CUST0009,2026-05-24,Beauty,Phone,The website is not loading properly.,Technical,Neutral,Medium,0,4,13,Resolved
+CMP0967,CUST0190,2026-05-04,Accessories,Email,I cannot update my account details. I am very frustrated.,Account,Negative,Critical,1,2,11,In Progress
+CMP0968,CUST0128,2025-03-27,Clothing,Social Media,The product arrived damaged. I am very angry.,Product Quality,Negative,Low,0,2,10,In Progress
+CMP0969,CUST0160,2025-12-12,Clothing,Email,My refund request is still pending. I am very terrible.,Refund,Negative,Low,1,2,6,Resolved
+CMP0970,CUST0280,2026-05-27,Home,Website,My refund request is still pending. I am very angry.,Refund,Negative,Medium,0,2,6,In Progress
+CMP0971,CUST0066,2025-01-14,Clothing,Chat,My account was blocked unexpectedly. I am very angry.,Account,Negative,Critical,1,2,12,Open
+CMP0972,CUST0269,2026-05-14,Clothing,Chat,My order has not arrived yet. I am very angry.,Delivery,Negative,Low,1,1,7,In Progress
+CMP0973,CUST0166,2026-01-16,Accessories,Website,There is an incorrect amount on my invoice.,Billing,Neutral,Critical,1,5,3,In Progress
+CMP0974,CUST0129,2026-04-29,Beauty,Website,My refund request is still pending.,Refund,Neutral,High,1,5,15,In Progress
+CMP0975,CUST0214,2025-07-03,Clothing,Social Media,I am unable to reset my password. I am very terrible.,Account,Negative,Medium,1,2,2,Open
+CMP0976,CUST0049,2025-03-04,Accessories,Social Media,The product stopped working after two days.,Product Quality,Neutral,High,1,3,10,Open
+CMP0977,CUST0146,2026-03-13,Accessories,Phone,There is an incorrect amount on my invoice. I am very terrible.,Billing,Negative,Medium,0,2,6,Resolved
+CMP0978,CUST0053,2025-08-10,Home,Website,The customer service team was unhelpful. I am very frustrated.,Customer Service,Negative,High,0,1,5,Resolved
+CMP0979,CUST0243,2025-08-03,Clothing,Email,I was charged twice for my recent order. I am very frustrated.,Billing,Negative,High,1,2,13,Open
+CMP0980,CUST0166,2025-03-21,Electronics,Website,My order has not arrived yet. I am very frustrated.,Delivery,Negative,Low,0,1,9,In Progress
+CMP0981,CUST0194,2026-01-30,Beauty,Phone,The website is not loading properly. I am very disappointed.,Technical,Negative,High,0,2,5,Resolved
+CMP0982,CUST0224,2026-07-28,Beauty,Social Media,The product stopped working after two days. The support team was excellent.,Product Quality,Positive,High,0,4,12,In Progress
+CMP0983,CUST0239,2025-12-21,Beauty,Website,I cannot update my account details. I am very unacceptable.,Account,Negative,High,0,2,10,Resolved
+CMP0984,CUST0003,2026-08-24,Home,Phone,The package was delivered to the wrong address. I am very angry.,Delivery,Negative,Medium,1,1,2,In Progress
+CMP0985,CUST0023,2025-09-17,Home,Email,The product stopped working after two days. I am very frustrated.,Product Quality,Negative,Medium,1,2,10,Open
+CMP0986,CUST0280,2025-04-17,Electronics,Phone,I have contacted support several times without a solution. I am very frustrated.,Customer Service,Negative,High,1,2,1,Resolved
+CMP0987,CUST0062,2025-02-27,Beauty,Email,I cannot update my account details. I am very terrible.,Account,Negative,Critical,0,2,6,Open
+CMP0988,CUST0163,2025-06-23,Accessories,Phone,I have contacted support several times without a solution.,Customer Service,Neutral,Critical,0,3,9,Open
+CMP0989,CUST0089,2026-03-31,Electronics,Phone,My account was blocked unexpectedly. I am very angry.,Account,Negative,Low,0,1,10,Open
+CMP0990,CUST0239,2026-08-05,Electronics,Chat,I am unable to reset my password. I am very angry.,Account,Negative,Medium,1,2,15,In Progress
+CMP0991,CUST0087,2025-01-11,Clothing,Phone,I was charged twice for my recent order. I am very terrible.,Billing,Negative,High,0,1,8,Open
+CMP0992,CUST0195,2025-10-21,Clothing,Phone,I cannot update my account details. I am very terrible.,Account,Negative,High,0,1,3,Resolved
+CMP0993,CUST0152,2025-09-23,Beauty,Phone,The item quality is very poor.,Product Quality,Neutral,Medium,0,2,2,In Progress
+CMP0994,CUST0080,2026-07-05,Accessories,Website,The product stopped working after two days. I am very frustrated.,Product Quality,Negative,Medium,0,2,12,In Progress
+CMP0995,CUST0133,2025-08-12,Beauty,Phone,The product stopped working after two days. I am very disappointed.,Product Quality,Negative,Medium,1,1,1,Open
+CMP0996,CUST0018,2025-11-27,Electronics,Phone,My refund request is still pending. I am very unacceptable.,Refund,Negative,Low,1,2,14,Open
+CMP0997,CUST0157,2025-06-16,Beauty,Chat,The package was delivered to the wrong address. I am very disappointed.,Delivery,Negative,High,0,2,3,Open
+CMP0998,CUST0130,2026-01-18,Accessories,Phone,The website is not loading properly. I am very frustrated.,Technical,Negative,High,1,1,8,Resolved
+CMP0999,CUST0138,2026-08-15,Beauty,Chat,I cannot log in to my account. The support team was helpful.,Technical,Positive,High,0,5,1,Open
+CMP1000,CUST0067,2025-12-08,Electronics,Email,I have not received my refund. I am very frustrated.,Refund,Negative,Critical,0,1,5,Open
